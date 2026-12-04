@@ -1,0 +1,16 @@
+indicator,fictional measurement,source,example rubric,example score,saved status,actual covered weight,hypothetical weight,limitations
+market_demand,18 of 30 surveyed households report an unmet prescription service need,TEST FIXTURE,50–69% of a scoped survey reports unmet need → 75,75,Unreviewed,0,12.5,Small illustrative sample; cannot forecast sales.
+customer_activity,Median 42 visitors per hour in six observation windows,TEST FIXTURE,40–59 per hour across representative windows → 75,75,Unreviewed,0,12.5,Short sample period and fictional footfall.
+competitive_gap,Two operating pharmacies checked; neither offers the specified late service,TEST FIXTURE,Verified unmet service in at least two operating competitors → 75,75,Unreviewed,0,10.0,Fictional survey is separate from the one mapped pharmacy.
+road_access,One legal driveway; usable emergency access; limited turn options,TEST FIXTURE,Usable entry and emergency access but limited turns → 75,75,Unreviewed,0,5.0,Site routes and permissions need inspection.
+pedestrian_transit,170 m walked route to a stop; one uncontrolled crossing,TEST FIXTURE,Walk under 250 m with one uncontrolled crossing → 50,50,Unreviewed,0,5.0,Mapped distance alone does not establish walk route or service.
+parking_loading,Three authorized spaces; shared loading window,TEST FIXTURE,Three usable spaces with shared loading → 50,50,Unreviewed,0,5.0,Parking and loading rights need written confirmation.
+property_fit,120 m² documented floor area; 100 m² usable; minor alterations,TEST FIXTURE,Meets usable minimum with minor alterations → 75,75,Unreviewed,0,5.0,Requires measured plans and professional review.
+financial_fit,"LKR 120,000 monthly costs and LKR 1,160,000 upfront lease costs",TEST FIXTURE,Rent below mandate and known cost components; affordability unconfirmed → 50,50,Unreviewed,0,5.0,"No verified quote, turnover, working capital or financing."
+commercial_activity,Six of eight inspected units operating at two observation times,TEST FIXTURE,60–79% operating in defined frontage survey → 75,75,Unreviewed,0,7.5,No complete business inventory or growth trend.
+institutions_logistics,One clinic and one reachable supplier verified in a hypothetical survey,TEST FIXTURE,At least one nearby service anchor and feasible supplier → 75,75,Unreviewed,0,7.5,Institution referrals and supply terms are unknown.
+physical_hazards,Simulated drainage inspection found local ponding; no hazard clearance,TEST FIXTURE,Drainage concern with unresolved exposure → 50,50,Unreviewed,0,5.0,No flood or landslide determination.
+safety_security,Lit frontage; one unlit approach; emergency access unconfirmed,TEST FIXTURE,Mixed site conditions and incomplete emergency review → 50,50,Unreviewed,0,5.0,No safety clearance.
+utility_capacity,Simulated electricity and water present; backup power unspecified,TEST FIXTURE,Essential mains present with unresolved resilience → 50,50,Unreviewed,0,5.0,Capacity and cold-chain reliability need testing.
+visibility_frontage,6 m visible frontage; signage permission pending,TEST FIXTURE,Visible frontage but signage permission unresolved → 75,75,Unreviewed,0,5.0,No legal signage approval.
+medicine_handling,Separate lockable room; no cold-chain validation,TEST FIXTURE,Secure room with incomplete cold-chain checks → 50,50,Unreviewed,0,5.0,No premises or pharmacy licensing approval.

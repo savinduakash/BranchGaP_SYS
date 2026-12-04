@@ -1,0 +1,15 @@
+.dependencies/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+data/*.sqlite*
+data/raw/*
+reports/*
+/demo_results/
+/.aws/
+/.agents/
+/.codex/
+.env
+.env.*
+!.env.example

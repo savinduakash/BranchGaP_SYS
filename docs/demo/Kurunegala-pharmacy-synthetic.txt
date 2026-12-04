@@ -1,0 +1,877 @@
+                                                    BRANCHGAP
+
+LOCATION DECISION REPORT
+
+SYNTHETIC DEMONSTRATION — NOT FOR BUSINESS
+DECISIONS
+Client: Illustrative training study | Sector: Pharmacies | Scope: Kurunegala
+
+
+Decision mode: KNOWN_SITE_COMPARE | Rent ceiling: 100000.0 LKR
+
+
+Analyst review: 2026-11-19T11:40:05.892658+00:00
+
+
+1. Executive assessment
+ Candidate                             Recommendation                                                 Score / coverage
+
+
+ Illustrative map point · no listing   Insufficient evidence                                          N/A / 0%
+
+
+ TEST · Kurunegala Pharmacy            Insufficient evidence                                          N/A / 0%
+ Property 01
+
+
+
+No defensible ranking until comparable evidence and gates are reviewed
+
+
+Score means suitability against documented analyst rubrics. Coverage is the weighted share of intended indicators with
+qualified evidence; it is not statistical confidence.
+
+
+Illustrative map point · no listing — blocking conditions: None recorded. Needs verification: Planning, legal use and
+required permissions, Essential utility capacity, Essential access and emergency access, Unacceptable physical and
+environmental exposure, Control, owner authority or rights to use, Critical safety and security evidence, Parking
+requirement where applicable, Medicine storage and dispensing conditions, Transaction requirement, Mandatory price
+ceiling (LKR), Minimum required area (m²).
+
+
+TEST · Kurunegala Pharmacy Property 01 — blocking conditions: None recorded. Needs verification: Planning, legal use
+and required permissions, Essential utility capacity, Essential access and emergency access, Unacceptable physical and
+environmental exposure, Control, owner authority or rights to use, Critical safety and security evidence, Parking
+requirement where applicable, Medicine storage and dispensing conditions, Current authorized listing availability.
+
+
+
+Decision boundary
+
+This is decision support for further due diligence. It does not predict footfall, sales, profit or investment returns, establish
+legal title, or grant regulatory or construction approval.
+
+
+
+
+BRANCHGAP · Analyst reviewed · 6647cfe5                                                                                            1
+2. Sites, catchment and comparable evidence
+Catchment: 500 meters, WGS84 great-circle distance. This radial approximation does not measure walking or driving
+time.
+
+
+     SCHEMATIC CATCHMENTS · NORTH ↑
+
+
+
+
+                                                             2
+                                                             1
+
+
+
+
+     100 m
+
+
+
+
+ Pin         Property reference                             Latitude / longitude                 Quoted rent (LKR)
+
+
+ 1           Illustrative map point · no listing            7.486300, 80.364700                  N/A
+
+
+ 2           TEST · Kurunegala Pharmacy Property 01         7.486300, 80.364700                  85000.0
+
+
+
+
+Illustrative map point · no listing
+
+ Factor / weight                            Raw value                                                  Normalized score
+
+
+ market_demand / 12.5%                      N/A                                                        N/A
+
+
+ customer_activity / 12.5%                  N/A                                                        N/A
+
+
+ population_context / 0.0%                  N/A                                                        N/A
+
+
+ competitive_gap / 10.0%                    N/A                                                        N/A
+
+
+ road_access / 5.0%                         N/A                                                        N/A
+
+
+ pedestrian_transit / 5.0%                  N/A                                                        N/A
+
+
+ parking_loading / 5.0%                     N/A                                                        N/A
+
+
+ property_fit / 5.0%                        N/A                                                        N/A
+
+
+ financial_fit / 5.0%                       N/A                                                        N/A
+
+
+ commercial_activity / 7.5%                 N/A                                                        N/A
+
+
+
+BRANCHGAP · Analyst reviewed · 6647cfe5                                                                               2
+ Factor / weight                 Raw value                                                                  Normalized score
+
+
+ institutions_logistics / 7.5%   N/A                                                                        N/A
+
+
+ physical_hazards / 5.0%         N/A                                                                        N/A
+
+
+ safety_security / 5.0%          N/A                                                                        N/A
+
+
+ utility_capacity / 5.0%         N/A                                                                        N/A
+
+
+ documented_change / 0.0%        N/A                                                                        N/A
+
+
+ visibility_frontage / 5.0%      N/A                                                                        N/A
+
+
+ medicine_handling / 5.0%        N/A                                                                        N/A
+
+
+
+
+TEST · Kurunegala Pharmacy Property 01
+
+ Factor / weight                 Raw value                                                                  Normalized score
+
+
+ market_demand / 12.5%           TEST FIXTURE · 18 of 30 surveyed households report an unmet                N/A
+                                 prescription service need
+
+
+ customer_activity / 12.5%       TEST FIXTURE · Median 42 visitors per hour in six observation windows      N/A
+
+
+ population_context / 0.0%       N/A                                                                        N/A
+
+
+ competitive_gap / 10.0%         TEST FIXTURE · Two operating pharmacies checked; neither offers the        N/A
+                                 specified late service
+
+
+ road_access / 5.0%              TEST FIXTURE · One legal driveway; usable emergency access; limited        N/A
+                                 turn options
+
+
+ pedestrian_transit / 5.0%       TEST FIXTURE · 170 m walked route to a stop; one uncontrolled crossing     N/A
+
+
+ parking_loading / 5.0%          TEST FIXTURE · Three authorized spaces; shared loading window              N/A
+
+
+ property_fit / 5.0%             TEST FIXTURE · 120 m² documented floor area; 100 m² usable; minor          N/A
+                                 alterations
+
+
+ financial_fit / 5.0%            TEST FIXTURE · LKR 120,000 monthly costs and LKR 1,160,000 upfront         N/A
+                                 lease costs
+
+
+ commercial_activity / 7.5%      TEST FIXTURE · Six of eight inspected units operating at two observation   N/A
+                                 times
+
+
+ institutions_logistics / 7.5%   TEST FIXTURE · One clinic and one reachable supplier verified in a         N/A
+                                 hypothetical survey
+
+
+ physical_hazards / 5.0%         TEST FIXTURE · Simulated drainage inspection found local ponding; no       N/A
+                                 hazard clearance
+
+
+ safety_security / 5.0%          TEST FIXTURE · Lit frontage; one unlit approach; emergency access          N/A
+                                 unconfirmed
+
+
+
+
+BRANCHGAP · Analyst reviewed · 6647cfe5                                                                                    3
+ Factor / weight                 Raw value                                                              Normalized score
+
+
+ utility_capacity / 5.0%         TEST FIXTURE · Simulated electricity and water present; backup power   N/A
+                                 unspecified
+
+
+ documented_change / 0.0%        N/A                                                                    N/A
+
+
+ visibility_frontage / 5.0%      TEST FIXTURE · 6 m visible frontage; signage permission pending        N/A
+
+
+ medicine_handling / 5.0%        TEST FIXTURE · Separate lockable room; no cold-chain validation        N/A
+
+
+
+
+BRANCHGAP · Analyst reviewed · 6647cfe5                                                                                4
+3. Evidence ledger and review checklist
+
+Illustrative map point · no listing
+
+control: unknown | No date | Needs verification
+
+
+permissions: unknown | No date | Needs verification
+
+
+utilities: unknown | No date | Needs verification
+
+
+access: unknown | No date | Needs verification
+
+
+hazards: unknown | No date | Needs verification
+
+
+
+TEST · Kurunegala Pharmacy Property 01
+
+control: unknown | No date | Needs verification
+
+
+permissions: unknown | No date | Needs verification
+
+
+utilities: unknown | No date | Needs verification
+
+
+access: unknown | No date | Needs verification
+
+
+hazards: unknown | No date | Needs verification
+
+
+
+Reviewed external geographic evidence
+
+Illustrative map point · no listing | 500 m | Reviewed by Demo walkthrough on 2026-11-19T10:39:36.561207+00:00
+
+
+Evidence review: Reviewed for demonstration only. The source is an OSM snapshot. Site conditions and availability are
+unknown.
+
+
+Observed mapped counts: {'roads': 94, 'education': 5, 'grocery': 1, 'bank': 13, 'office': 11, 'retail': 3, 'healthcare': 1, 'transit':
+1, 'pharmacy': 1, 'cafe': 1}
+
+
+Nearest mapped road: 3.97 metres
+
+
+Nearest mapped transport: 104.66 metres
+
+
+Potential complementary categories: {'grocery': 1, 'healthcare': 1, 'transit': 1}
+
+
+Census: not assessed | Attach an approved authoritative census catchment for this site and radius
+
+
+Flood: not assessed. Site safety requires independent verification.
+
+
+
+
+BRANCHGAP · Analyst reviewed · 6647cfe5                                                                                              5
+Landslide: not assessed. Site safety requires independent verification.
+
+
+© OpenStreetMap contributors | ODbL 1.0 | https://www.openstreetmap.org/copyright | geo-822f1741165a457e035cd75f |
+2026-11-18T21:21:02Z | SHA-256 0eb60566cee54702abf47066bb52f61b315a8e9ef7b21d9a7b65d1385e174012
+
+
+Observed mapped counts describe supplied sources with unknown completeness.
+
+
+A missing or nonintersecting hazard feature does not establish safety.
+
+
+Distances are geometric. Shared endpoints do not establish permitted connectivity or travel times.
+
+
+Complementary categories are potential context based on the industry anchor registry.
+
+
+
+Reviewed external geographic evidence
+
+Kurunegala Pharmacy Property 01 | Tst | 500 m | Reviewed by hh on 2026-11-19T11:36:09.976796+00:00
+
+
+Evidence review: i reviewd evidence
+
+
+Observed mapped counts: {'roads': 94, 'education': 5, 'grocery': 1, 'bank': 13, 'office': 11, 'retail': 3, 'healthcare': 1, 'transit':
+1, 'pharmacy': 1, 'cafe': 1}
+
+
+Nearest mapped road: 3.97 metres
+
+
+Nearest mapped transport: 104.66 metres
+
+
+Potential complementary categories: {'grocery': 1, 'healthcare': 1, 'transit': 1}
+
+
+Census: not assessed | Attach an approved authoritative census catchment for this site and radius
+
+
+Flood: not assessed. Site safety requires independent verification.
+
+
+Landslide: not assessed. Site safety requires independent verification.
+
+
+© OpenStreetMap contributors | ODbL 1.0 | https://www.openstreetmap.org/copyright | geo-822f1741165a457e035cd75f |
+2026-11-18T21:21:02Z | SHA-256 0eb60566cee54702abf47066bb52f61b315a8e9ef7b21d9a7b65d1385e174012
+
+
+Observed mapped counts describe supplied sources with unknown completeness.
+
+
+A missing or nonintersecting hazard feature does not establish safety.
+
+
+Distances are geometric. Shared endpoints do not establish permitted connectivity or travel times.
+
+
+Complementary categories are potential context based on the industry anchor registry.
+
+
+
+Source ledger
+
+No relevant geographic dataset was available at analysis time. Missing metrics remain N/A.
+
+
+
+
+BRANCHGAP · Analyst reviewed · 6647cfe5                                                                                              6
+OpenStreetMap-derived inputs, where supplied, require © OpenStreetMap contributors and the applicable ODbL terms. No
+completeness guarantee is implied.
+
+
+
+Field-visit checklist
+
+Reconfirm property control and availability; verify access and loading, usable area, rent/deposit/fit-out quotations, water
+and electricity; review hazard evidence; seek qualified title, planning, engineering and sector approval checks.
+
+
+
+
+BRANCHGAP · Analyst reviewed · 6647cfe5                                                                                       7
+4. Property opportunities, methodology and limitations
+
+Versioned industry assessment
+
+Pharmacies | pharmacy-assessment-v1 | Provisional business hypotheses for analyst review.
+
+
+Analyst recommendation (Demo walkthrough): Synthetic demonstration only. Collect a real listing, independent field
+evidence, and professional reviews before making any recommendation.
+
+
+
+Illustrative map point · no listing
+
+ Category                                                        Weight                  Qualified weight          Score
+
+
+ Market demand                                                   25                      0                         N/A
+
+
+ Competition and market gap                                      10                      0                         N/A
+
+
+ Accessibility                                                   15                      0                         N/A
+
+
+ Property and financial viability                                15                      0                         N/A
+
+
+ Commercial ecosystem                                            15                      0                         N/A
+
+
+ Physical and environmental risk                                 10                      0                         N/A
+
+
+ Infrastructure                                                  5                       0                         N/A
+
+
+ Growth potential                                                0                       0                         N/A
+
+
+ Visibility and convenience                                      5                       0                         N/A
+
+
+
+Planning, legal use and required permissions | unresolved | Dated evidence required | Date unavailable
+
+
+Essential utility capacity | unresolved | Dated evidence required | Date unavailable
+
+
+Essential access and emergency access | unresolved | Dated evidence required | Date unavailable
+
+
+Unacceptable physical and environmental exposure | unresolved | Dated evidence required | Date unavailable
+
+
+Control, owner authority or rights to use | unresolved | Dated evidence required | Date unavailable
+
+
+Critical safety and security evidence | unresolved | Dated evidence required | Date unavailable
+
+
+Parking requirement where applicable | unresolved | Dated evidence required | Date unavailable
+
+
+Professional planning, title and engineering review for development land | not applicable | Development land condition | Date unavailable
+
+
+Medicine storage and dispensing conditions | unresolved | Dated evidence required | Date unavailable
+
+
+
+
+BRANCHGAP · Analyst reviewed · 6647cfe5                                                                                                8
+Transaction requirement | unresolved | See study requirements | Date unavailable
+
+
+Mandatory price ceiling (LKR) | unresolved | See study requirements | Date unavailable
+
+
+Minimum required area (m²) | unresolved | See study requirements | Date unavailable
+
+
+Search radius (m) | not applicable | See study requirements | Date unavailable
+
+
+market demand | No data available | No evidence | Date unavailable | Analyst-reviewed 0–100 rating using a shared documented rubric
+
+
+customer activity | No data available | No evidence | Date unavailable | Analyst-reviewed 0–100 rating using a shared documented rubric
+
+
+population context | No data available | No evidence | Date unavailable | Context only
+
+
+competitive gap | Data available but not qualified | No evidence | Date unavailable | Analyst-reviewed 0–100 rating using a shared
+documented rubric
+
+
+Mapped observation: 1 | Verify operating pharmacies and survey coverage, then document an independently observed unmet service
+need.
+
+
+road access | Data available but not qualified | No evidence | Date unavailable | Analyst-reviewed 0–100 rating using a shared
+documented rubric
+
+
+Mapped observation: 3.97 | Inspect the actual entrance, permitted turns, emergency access and customer access at representative
+times.
+
+
+pedestrian transit | Data available but not qualified | No evidence | Date unavailable | Analyst-reviewed 0–100 rating using a shared
+documented rubric
+
+
+Mapped observation: 104.66 | Walk the route and confirm crossings, accessibility and current transit service.
+
+
+parking loading | No data available | No evidence | Date unavailable | Analyst-reviewed 0–100 rating using a shared documented rubric
+
+
+property fit | No data available | No evidence | Date unavailable | Analyst-reviewed 0–100 rating using a shared documented rubric
+
+
+financial fit | No data available | No evidence | Date unavailable | Analyst-reviewed 0–100 rating using a shared documented rubric
+
+
+commercial activity | Data available but not qualified | No evidence | Date unavailable | Analyst-reviewed 0–100 rating using a shared
+documented rubric
+
+
+Mapped observation: {'grocery': 1, 'bank': 13, 'office': 11, 'retail': 3, 'pharmacy': 1, 'cafe': 1} | Review the indicator-specific field evidence
+before scoring.
+
+
+institutions logistics | Data available but not qualified | No evidence | Date unavailable | Analyst-reviewed 0–100 rating using a shared
+documented rubric
+
+
+Mapped observation: {'education': 5, 'office': 11, 'healthcare': 1, 'transit': 1} | Review the indicator-specific field evidence before scoring.
+
+
+physical hazards | No data available | No evidence | Date unavailable | Analyst-reviewed 0–100 rating using a shared documented rubric
+
+
+safety security | No data available | No evidence | Date unavailable | Analyst-reviewed 0–100 rating using a shared documented rubric
+
+
+utility capacity | No data available | No evidence | Date unavailable | Analyst-reviewed 0–100 rating using a shared documented rubric
+
+
+documented change | No data available | No evidence | Date unavailable | Analyst-reviewed 0–100 rating using a shared documented
+rubric
+
+
+BRANCHGAP · Analyst reviewed · 6647cfe5                                                                                                              9
+visibility frontage | No data available | No evidence | Date unavailable | Analyst-reviewed 0–100 rating using a shared documented rubric
+
+
+medicine handling | No data available | No evidence | Date unavailable | Analyst-reviewed 0–100 rating using a shared documented
+rubric
+
+
+Observed competitors: 1 | Reviewed mapped observations; completeness unknown; counts provide context
+
+
+
+TEST · Kurunegala Pharmacy Property 01
+
+ Category                                                        Weight                  Qualified weight          Score
+
+
+ Market demand                                                   25                      0                         N/A
+
+
+ Competition and market gap                                      10                      0                         N/A
+
+
+ Accessibility                                                   15                      0                         N/A
+
+
+ Property and financial viability                                15                      0                         N/A
+
+
+ Commercial ecosystem                                            15                      0                         N/A
+
+
+ Physical and environmental risk                                 10                      0                         N/A
+
+
+ Infrastructure                                                  5                       0                         N/A
+
+
+ Growth potential                                                0                       0                         N/A
+
+
+ Visibility and convenience                                      5                       0                         N/A
+
+
+
+Planning, legal use and required permissions | unresolved | Dated evidence required | Date unavailable
+
+
+Essential utility capacity | unresolved | Dated evidence required | Date unavailable
+
+
+Essential access and emergency access | unresolved | Dated evidence required | Date unavailable
+
+
+Unacceptable physical and environmental exposure | unresolved | TEST FIXTURE · no parcel hazard clearance | Date unavailable
+
+
+Control, owner authority or rights to use | unresolved | Dated evidence required | Date unavailable
+
+
+Critical safety and security evidence | unresolved | Dated evidence required | Date unavailable
+
+
+Parking requirement where applicable | unresolved | Dated evidence required | Date unavailable
+
+
+Professional planning, title and engineering review for development land | not applicable | Development land condition | Date unavailable
+
+
+Medicine storage and dispensing conditions | unresolved | TEST FIXTURE · no pharmacy licence or cold-chain validation | Date
+unavailable
+
+
+Transaction requirement | pass | See study requirements | Date unavailable
+
+
+Mandatory price ceiling (LKR) | pass | See study requirements | Date unavailable
+
+
+
+
+BRANCHGAP · Analyst reviewed · 6647cfe5                                                                                               10
+Minimum required area (m²) | pass | See study requirements | Date unavailable
+
+
+Search radius (m) | not applicable | See study requirements | Date unavailable
+
+
+Current authorized listing availability | unresolved | See study requirements | Date unavailable
+
+
+market demand | Data awaiting analyst review | TEST FIXTURE | 2026-11-19T11:35:03.559888Z | 50–69% of a scoped survey reports
+unmet need → 75
+
+
+customer activity | Data awaiting analyst review | TEST FIXTURE | 2026-11-19T11:35:03.559888Z | 40–59 per hour across
+representative windows → 75
+
+
+population context | No data available | No evidence | Date unavailable | Context only
+
+
+competitive gap | Data awaiting analyst review | TEST FIXTURE | 2026-11-19T11:35:03.559888Z | Verified unmet service in at least two
+operating competitors → 75
+
+
+Mapped observation: 1 | Verify operating pharmacies and survey coverage, then document an independently observed unmet service
+need.
+
+
+road access | Data awaiting analyst review | TEST FIXTURE | 2026-11-19T11:35:03.559888Z | Usable entry and emergency access but
+limited turns → 75
+
+
+Mapped observation: 3.97 | Inspect the actual entrance, permitted turns, emergency access and customer access at representative
+times.
+
+
+pedestrian transit | Data awaiting analyst review | TEST FIXTURE | 2026-11-19T11:35:03.559888Z | Walk under 250 m with one
+uncontrolled crossing → 50
+
+
+Mapped observation: 104.66 | Walk the route and confirm crossings, accessibility and current transit service.
+
+
+parking loading | Data awaiting analyst review | TEST FIXTURE | 2026-11-19T11:35:03.559888Z | Three usable spaces with shared
+loading → 50
+
+
+property fit | Data awaiting analyst review | TEST FIXTURE | 2026-11-19T11:35:03.559888Z | Meets usable minimum with minor
+alterations → 75
+
+
+financial fit | Data awaiting analyst review | TEST FIXTURE | 2026-11-19T11:35:03.559888Z | Rent below mandate and known cost
+components; affordability unconfirmed → 50
+
+
+commercial activity | Data awaiting analyst review | TEST FIXTURE | 2026-11-19T11:35:03.559888Z | 60–79% operating in defined
+frontage survey → 75
+
+
+Mapped observation: {'grocery': 1, 'bank': 13, 'office': 11, 'retail': 3, 'pharmacy': 1, 'cafe': 1} | Review the indicator-specific field evidence
+before scoring.
+
+
+institutions logistics | Data awaiting analyst review | TEST FIXTURE | 2026-11-19T11:35:03.559888Z | At least one nearby service
+anchor and feasible supplier → 75
+
+
+Mapped observation: {'education': 5, 'office': 11, 'healthcare': 1, 'transit': 1} | Review the indicator-specific field evidence before scoring.
+
+
+physical hazards | Data awaiting analyst review | TEST FIXTURE | 2026-11-19T11:35:03.559888Z | Drainage concern with unresolved
+exposure → 50
+
+
+safety security | Data awaiting analyst review | TEST FIXTURE | 2026-11-19T11:35:03.559888Z | Mixed site conditions and incomplete
+emergency review → 50
+
+
+
+
+BRANCHGAP · Analyst reviewed · 6647cfe5                                                                                                          11
+utility capacity | Data awaiting analyst review | TEST FIXTURE | 2026-11-19T11:35:03.559888Z | Essential mains present with
+unresolved resilience → 50
+
+
+documented change | No data available | No evidence | Date unavailable | Analyst-reviewed 0–100 rating using a shared documented
+rubric
+
+
+visibility frontage | Data awaiting analyst review | TEST FIXTURE | 2026-11-19T11:35:03.559888Z | Visible frontage but signage
+permission unresolved → 75
+
+
+medicine handling | Data awaiting analyst review | TEST FIXTURE | 2026-11-19T11:35:03.559888Z | Secure room with incomplete
+cold-chain checks → 50
+
+
+Observed competitors: 1 | Reviewed mapped observations; completeness unknown; counts provide context
+
+
+Monthly cost: 120,000.00 LKR
+
+
+Lease upfront: 1,160,000.00 LKR
+
+
+Acquisition upfront: Unavailable
+
+
+Quoted input source: TEST FIXTURE · fictional financial inputs | 2026-11-19T11:35:03.559888Z | Within freshness window
+
+
+
+Inventory screening context
+
+The versioned assessment determines property eligibility. Inventory screening tracks available leads.
+
+
+Provisional advertised leads: 1. Availability-confirmed leads requiring further suitability review: 0. These leads are
+excluded from the final actionable shortlist.
+
+
+
+Scoring and sensitivity
+
+Score = sum(available factor weight × factor score) / sum(available factor weights). A score is shown only with at least
+60% weighted evidence coverage. Hard failures override the score. Unknown hard constraints cannot pass automatically.
+Raw competitor counts require a documented rubric before they can inform a score.
+
+
+Profile: pharmacy-assessment-v1 | Engine: assessment-framework-v1 | Weights: {'market_demand': 12.5,
+'customer_activity': 12.5, 'population_context': 0.0, 'competitive_gap': 10.0, 'road_access': 5.0, 'pedestrian_transit': 5.0,
+'parking_loading': 5.0, 'property_fit': 5.0, 'financial_fit': 5.0, 'commercial_activity': 7.5, 'institutions_logistics': 7.5,
+'physical_hazards': 5.0, 'safety_security': 5.0, 'utility_capacity': 5.0, 'documented_change': 0.0, 'visibility_frontage': 5.0,
+'medicine_handling': 5.0}
+
+
+Sensitivity: insufficient comparable qualified candidates for a ranking experiment.
+
+
+Profile weights are unvalidated business hypotheses.
+
+
+Qualified coverage measures available weighted evidence and is not statistical confidence.
+
+
+GN population and verification-priority scores are context only for this framework.
+
+
+
+
+BRANCHGAP · Analyst reviewed · 6647cfe5                                                                                           12
+Location assessment does not forecast sales or profit. Obtain qualified legal, title and engineering advice.
+
+
+Input snapshot SHA-256: 52c824873480e1c0cfce846199693821a8b55614fa0fd5c5015e797f4dda990a
+
+
+Availability and constraints are historical snapshots. Confirmations can lapse or change after this report; recheck before any transaction.
+
+
+
+
+BRANCHGAP · Analyst reviewed · 6647cfe5                                                                                                 13
+       SYNTHETIC DEMONSTRATION — NOT FOR
+               BUSINESS DECISIONS
+QA appendix · in-memory calculator exercise
+The application report records 0% qualified coverage and no suitability score. The figures below
+illustrate the engine only. Hypothetical qualification was never saved as reviewed evidence.
+
+Synthetic property: 100% hypothetical coverage and 66.2/100. Outcome: conditional. The
+illustrated location has no qualified inputs. Neither candidate qualifies for ranking or sensitivity
+analysis.
+
+
+Fictional property inputs
+Coordinates 7.486300 N, 80.364700 E. Advertised only. Rent LKR 85,000; usable area 100 m²;
+documented floor area 120 m²; land area 250 m²; deposit LKR 510,000; fit-out LKR 650,000;
+assumed monthly operating costs LKR 35,000.
+
+Market demand · illustrative rating 75/100
+18 of 30 surveyed households report an unmet prescription service need
+50–69% of a scoped survey reports unmet need → 75
+Small illustrative sample; cannot forecast sales.
+
+Customer activity · illustrative rating 75/100
+Median 42 visitors per hour in six observation windows
+40–59 per hour across representative windows → 75
+Short sample period and fictional footfall.
+
+Competitive gap · illustrative rating 75/100
+Two operating pharmacies checked; neither offers the specified late service
+Verified unmet service in at least two operating competitors → 75
+Fictional survey is separate from the one mapped pharmacy.
+
+Road access · illustrative rating 75/100
+One legal driveway; usable emergency access; limited turn options
+Usable entry and emergency access but limited turns → 75
+Site routes and permissions need inspection.
+
+Pedestrian transit · illustrative rating 50/100
+170 m walked route to a stop; one uncontrolled crossing
+Walk under 250 m with one uncontrolled crossing → 50
+Mapped distance alone does not establish walk route or service.
+
+Parking loading · illustrative rating 50/100
+Three authorized spaces; shared loading window
+Three usable spaces with shared loading → 50
+Parking and loading rights need written confirmation.
+
+Property fit · illustrative rating 75/100
+120 m² documented floor area; 100 m² usable; minor alterations
+Meets usable minimum with minor alterations → 75
+Requires measured plans and professional review.
+Financial fit · illustrative rating 50/100
+LKR 120,000 monthly costs and LKR 1,160,000 upfront lease costs
+Rent below mandate and known cost components; affordability unconfirmed → 50
+No verified quote, turnover, working capital or financing.
+
+Commercial activity · illustrative rating 75/100
+Six of eight inspected units operating at two observation times
+60–79% operating in defined frontage survey → 75
+No complete business inventory or growth trend.
+
+Institutions logistics · illustrative rating 75/100
+One clinic and one reachable supplier verified in a hypothetical survey
+At least one nearby service anchor and feasible supplier → 75
+Institution referrals and supply terms are unknown.
+
+Physical hazards · illustrative rating 50/100
+Simulated drainage inspection found local ponding; no hazard clearance
+Drainage concern with unresolved exposure → 50
+No flood or landslide determination.
+
+Safety security · illustrative rating 50/100
+Lit frontage; one unlit approach; emergency access unconfirmed
+Mixed site conditions and incomplete emergency review → 50
+No safety clearance.
+
+Utility capacity · illustrative rating 50/100
+Simulated electricity and water present; backup power unspecified
+Essential mains present with unresolved resilience → 50
+Capacity and cold-chain reliability need testing.
+
+Visibility frontage · illustrative rating 75/100
+6 m visible frontage; signage permission pending
+Visible frontage but signage permission unresolved → 75
+No legal signage approval.
+
+Medicine handling · illustrative rating 50/100
+Separate lockable room; no cold-chain validation
+Secure room with incomplete cold-chain checks → 50
+No premises or pharmacy licensing approval.
+

@@ -1,0 +1,1611 @@
+district_code,ds_code,gn_code,gn_name,ds_name,total_population,census_year,source
+61,3,5,Jayanthipura,Giribawa,906,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,3,10,Bambare,Giribawa,1245,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,3,15,Sandagala Palatha,Giribawa,1059,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,3,20,Perakumpura,Giribawa,1490,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,3,25,Solepura,Giribawa,1161,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,3,30,Halmillagala,Giribawa,843,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,3,35,Thimbiripokuna,Giribawa,893,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,3,40,Serasumgala,Giribawa,688,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,3,45,Kokmaduwa,Giribawa,731,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,3,50,Orugala,Giribawa,1176,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,3,55,Mahasenpura,Giribawa,813,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,3,60,Weerapokuna,Giribawa,1189,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,3,65,Hasthirajapura,Giribawa,1300,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,3,70,Thammitagama,Giribawa,656,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,3,75,Damsopura,Giribawa,1127,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,3,80,Solewewa,Giribawa,1854,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,3,85,Pathane Wewa,Giribawa,899,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,3,90,Abhayapura,Giribawa,594,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,3,95,Sangabopura,Giribawa,994,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,3,100,Gurulupitigama,Giribawa,1500,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,3,105,Warawewa,Giribawa,1238,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,3,110,Pothana,Giribawa,989,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,3,115,Pahala Giribawa,Giribawa,763,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,3,120,Ihala Giribawa,Giribawa,1025,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,3,125,Weragala,Giribawa,411,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,3,130,Ihala Maradankadawala,Giribawa,616,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,3,135,Hettiarachchigama,Giribawa,984,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,3,140,Gampola,Giribawa,433,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,3,145,Aliyawetunuwewa,Giribawa,1397,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,3,150,Thambutta,Giribawa,763,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,3,155,Thammennawa,Giribawa,418,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,3,160,Mailewa,Giribawa,724,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,3,165,Madige,Giribawa,1679,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,3,170,Wannikudawewa,Giribawa,1161,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,3,175,Sangappalaya,Giribawa,1210,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,6,5,Medagama,Galgamuwa,1678,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,6,10,Walagambapura,Galgamuwa,852,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,6,15,Gemunupura,Galgamuwa,559,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,6,20,Ethiniwetunugala,Galgamuwa,1051,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,6,25,Thissapura,Galgamuwa,815,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,6,30,Medagama East,Galgamuwa,911,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,6,35,Senarathgama,Galgamuwa,875,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,6,40,Kumbukwewa,Galgamuwa,602,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,6,45,Mahagalkadawala,Galgamuwa,1231,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,6,50,Usgala Siyambalangamuwa,Galgamuwa,843,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,6,55,Kepela,Galgamuwa,1019,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,6,60,Bandaragama,Galgamuwa,1412,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,6,65,Ganangamuwa,Galgamuwa,1555,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,6,70,Padavigama,Galgamuwa,1801,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,6,75,Meegalewa,Galgamuwa,2311,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,6,80,Lassanagama,Galgamuwa,784,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,6,85,Track 4 Usgala,Galgamuwa,589,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,6,90,Jayalanda,Galgamuwa,1048,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,6,95,Padipanchawa,Galgamuwa,1041,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,6,100,Buduruwakanda,Galgamuwa,882,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,6,105,Kallanchiya,Galgamuwa,708,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,6,110,Molewa,Galgamuwa,836,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,6,115,Nochchiya,Galgamuwa,773,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,6,120,Kohombankulama,Galgamuwa,1375,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,6,125,Ihala Nanneriya,Galgamuwa,912,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,6,130,Ihalagama,Galgamuwa,890,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,6,135,Ihala Palukandewa,Galgamuwa,1221,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,6,140,Pahala Palukandewa,Galgamuwa,1477,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,6,145,Monnankulama,Galgamuwa,1721,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,6,150,Divullewa,Galgamuwa,1158,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,6,155,Kurundankulama,Galgamuwa,1038,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,6,160,Kelegama,Galgamuwa,706,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,6,165,Siyambalewa,Galgamuwa,806,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,6,170,Walaswewa,Galgamuwa,850,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,6,175,Porottukadawala,Galgamuwa,463,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,6,180,Bulnewa,Galgamuwa,1230,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,6,185,Ulpathagama,Galgamuwa,940,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,6,190,Kokwewa,Galgamuwa,947,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,6,195,Mahagalgamuwa,Galgamuwa,1759,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,6,200,Galgamuwa Town,Galgamuwa,1151,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,6,205,Aluthherathgama,Galgamuwa,799,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,6,210,Mottapettewa,Galgamuwa,618,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,6,215,Karuwalagaswewa,Galgamuwa,949,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,6,220,Jayabima,Galgamuwa,1040,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,6,225,Palugolla,Galgamuwa,546,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,6,230,Mahananneriya North,Galgamuwa,839,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,6,235,Mahananneriya South,Galgamuwa,634,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,6,240,Wewaranawetiya,Galgamuwa,869,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,6,245,Nallachchiya,Galgamuwa,966,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,6,250,Medawachchiya,Galgamuwa,525,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,6,255,Peddogama,Galgamuwa,513,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,6,260,Katuwewa,Galgamuwa,862,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,6,265,Thorawa,Galgamuwa,980,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,6,270,Nahettikulama,Galgamuwa,866,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,6,275,Wadugama,Galgamuwa,1386,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,6,280,Konwewa,Galgamuwa,929,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,6,285,Kattakaduwa,Galgamuwa,1317,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,6,290,Ganedivulwewa,Galgamuwa,891,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,6,295,Wegedara,Galgamuwa,664,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,6,300,Madadombe,Galgamuwa,747,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,6,305,Kurundewa,Galgamuwa,978,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,6,310,Palukadawala,Galgamuwa,1021,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,9,5,Medinnoruwa,Ehetuwewa,1054,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,9,10,Mahaweli Thenna,Ehetuwewa,975,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,9,15,Andarawewa,Ehetuwewa,798,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,9,20,Bongama,Ehetuwewa,969,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,9,25,Katugampalagama,Ehetuwewa,1118,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,9,30,Maha Kathnoruwa,Ehetuwewa,617,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,9,35,Weliyawa,Ehetuwewa,876,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,9,40,Makulewa,Ehetuwewa,536,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,9,45,Vikadenigama,Ehetuwewa,628,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,9,50,Kuda Kathnoruwa,Ehetuwewa,733,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,9,55,Wedinigama,Ehetuwewa,633,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,9,60,Pothanegama,Ehetuwewa,746,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,9,65,Mudiyannegama,Ehetuwewa,841,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,9,70,Divulgane,Ehetuwewa,521,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,9,75,Ihala Digana,Ehetuwewa,962,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,9,80,Nithalawa,Ehetuwewa,528,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,9,85,Galapitadigana,Ehetuwewa,796,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,9,90,Ethinimole,Ehetuwewa,903,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,9,95,Ratnadivulwewa,Ehetuwewa,995,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,9,100,Nithogama,Ehetuwewa,868,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,9,105,Hiddewa,Ehetuwewa,1063,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,9,110,Kaduruwewa,Ehetuwewa,611,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,9,115,Ihala Embogama,Ehetuwewa,764,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,9,120,Maha Embogama,Ehetuwewa,634,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,9,125,Ehetuwewa,Ehetuwewa,981,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,9,130,Nakolagane,Ehetuwewa,767,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,9,135,Veheragodayaya,Ehetuwewa,584,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,9,140,Yaddessawa,Ehetuwewa,759,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,9,145,Atharagalla,Ehetuwewa,854,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,9,150,Gurugoda,Ehetuwewa,1218,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,9,155,Eriyawa,Ehetuwewa,1139,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,9,160,Hunugallewa,Ehetuwewa,891,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,9,165,Thimbiriyawa,Ehetuwewa,560,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,9,170,Walathwewa,Ehetuwewa,555,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,9,175,Nabadewa,Ehetuwewa,840,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,12,5,Kasikote West,Ambanpola,887,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,12,10,Kasikote East,Ambanpola,732,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,12,15,Belungala,Ambanpola,1241,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,12,20,Abakolawewa North,Ambanpola,608,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,12,25,Amunugama,Ambanpola,1181,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,12,30,Ambanpola North,Ambanpola,1664,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,12,35,Nelumpathwewa,Ambanpola,1134,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,12,40,Maha Divulwewa,Ambanpola,783,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,12,45,Ranoruwa,Ambanpola,529,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,12,50,Uda Divulwewa,Ambanpola,780,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,12,55,Ellabadagama,Ambanpola,1090,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,12,60,Ambanpola South,Ambanpola,1091,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,12,65,Kirimetiyawa,Ambanpola,1060,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,12,70,Abakolawewa South,Ambanpola,543,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,12,75,Serugoda,Ambanpola,705,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,12,80,Mediyawa,Ambanpola,1126,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,12,85,Dethawa,Ambanpola,773,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,12,90,Udangawa,Ambanpola,1346,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,12,95,Waragammana,Ambanpola,838,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,12,100,Borawewa,Ambanpola,616,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,12,105,Bakmeewewa,Ambanpola,685,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,12,110,Walaliya,Ambanpola,819,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,12,115,Palapathwala,Ambanpola,647,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,12,120,Kettapahuwa,Ambanpola,1201,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,12,125,Rolawa,Ambanpola,854,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,12,130,Udagama,Ambanpola,1138,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,12,135,Nekathi Kumbukwewa,Ambanpola,672,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,12,140,Waduressa,Ambanpola,772,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,15,5,Palugolla Track 10 A,Kotavehera,1024,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,15,10,Palugolla Track 10 B,Kotavehera,870,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,15,15,Palu Uswewa,Kotavehera,707,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,15,20,Kumbukwewa,Kotavehera,1076,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,15,25,Digannewa,Kotavehera,611,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,15,30,Kelegama,Kotavehera,730,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,15,35,Digannewatta,Kotavehera,581,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,15,40,Maha Mithawa,Kotavehera,978,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,15,45,Aluthgama,Kotavehera,756,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,15,50,Divullepitiya,Kotavehera,804,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,15,55,Meewellewa,Kotavehera,634,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,15,60,Galkadawala,Kotavehera,904,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,15,65,Elagammillawa,Kotavehera,1048,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,15,70,Yakadapatha,Kotavehera,821,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,15,75,Kudarawaliya,Kotavehera,830,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,15,80,Moragolla,Kotavehera,774,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,15,85,Kuda Mithawa,Kotavehera,474,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,15,90,Dehennegama,Kotavehera,822,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,15,95,Ihala Weeradadana,Kotavehera,705,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,15,100,Monnekulama,Kotavehera,671,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,15,105,Kotavehera,Kotavehera,1463,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,15,110,Maha Kirinda A,Kotavehera,563,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,15,115,Maha Kirinda B,Kotavehera,717,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,15,120,Girilla,Kotavehera,614,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,15,125,Hidogama,Kotavehera,639,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,15,130,Sirisethagama,Kotavehera,516,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,15,135,Nawana,Kotavehera,544,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,15,140,Nagala,Kotavehera,1344,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,15,145,Ithewa,Kotavehera,769,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,15,150,Dodamgollegama,Kotavehera,520,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,15,155,Hulawa,Kotavehera,522,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,18,5,Koralayagama,Rasnayakapura,534,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,18,10,Malpanawa,Rasnayakapura,476,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,18,15,Abokkagama,Rasnayakapura,1104,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,18,20,Kanuketiya,Rasnayakapura,893,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,18,25,Ambale,Rasnayakapura,709,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,18,30,Udunowa,Rasnayakapura,551,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,18,35,Galpanawa,Rasnayakapura,573,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,18,40,Halambe,Rasnayakapura,387,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,18,45,Ottukulama,Rasnayakapura,855,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,18,50,Leekolapitiya,Rasnayakapura,710,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,18,55,Agara Uda,Rasnayakapura,308,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,18,60,Udahenegama,Rasnayakapura,909,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,18,65,Rambewa,Rasnayakapura,878,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,18,70,Thalakolawewa,Rasnayakapura,1038,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,18,75,Kanagullewa,Rasnayakapura,1438,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,18,80,Rasnayakapura,Rasnayakapura,1744,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,18,85,Kallanchiya,Rasnayakapura,739,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,18,90,Kuruvikulama,Rasnayakapura,587,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,18,95,Nammuwawa,Rasnayakapura,2501,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,18,100,Niraliyadda,Rasnayakapura,900,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,18,105,Ambagammana,Rasnayakapura,557,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,18,110,Unagolla,Rasnayakapura,1047,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,18,115,Kongaswalayagama,Rasnayakapura,920,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,18,120,Divullewa,Rasnayakapura,857,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,18,125,Kadigawa Track 1,Rasnayakapura,861,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,18,130,Kadigawa Track 3,Rasnayakapura,1032,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,18,135,Subhasinghapura,Rasnayakapura,1067,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,18,140,Magurankadawala,Rasnayakapura,737,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,21,5,Thumbulla,Nikaweratiya,1165,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,21,10,Waduressa,Nikaweratiya,531,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,21,15,Olupeliyawa,Nikaweratiya,712,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,21,20,Kandegedara,Nikaweratiya,1057,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,21,25,Hulugalla,Nikaweratiya,911,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,21,30,Mawathagama,Nikaweratiya,567,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,21,35,Pinnapolegama,Nikaweratiya,1088,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,21,40,Hulogedara,Nikaweratiya,944,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,21,45,Bogollagama,Nikaweratiya,1015,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,21,50,Dalukgolla,Nikaweratiya,999,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,21,55,Ihakolagama,Nikaweratiya,1290,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,21,60,Karakole,Nikaweratiya,1162,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,21,65,Hewenpelessa,Nikaweratiya,1645,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,21,70,Kivulegama,Nikaweratiya,757,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,21,75,Nabadewa,Nikaweratiya,1064,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,21,80,Diyagama,Nikaweratiya,817,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,21,85,Hathigammana,Nikaweratiya,1059,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,21,90,Kaluwennewa,Nikaweratiya,662,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,21,95,Heelogama,Nikaweratiya,840,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,21,100,Kebellewa,Nikaweratiya,1069,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,21,105,Budumuttawa,Nikaweratiya,1867,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,21,110,Galapitiyagama,Nikaweratiya,1472,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,21,115,Nikaweratiya North,Nikaweratiya,1670,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,21,120,Thimbiriyawa,Nikaweratiya,834,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,21,125,Galagedara,Nikaweratiya,1159,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,21,130,Randenigama,Nikaweratiya,760,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,21,135,Divullegoda,Nikaweratiya,970,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,21,140,Siyambalewa,Nikaweratiya,803,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,21,145,Wasiwewa,Nikaweratiya,568,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,21,150,Kirindigalla,Nikaweratiya,1165,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,21,155,Othota Divullewa,Nikaweratiya,1265,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,21,160,Halmillewa,Nikaweratiya,1221,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,21,165,Katagamuwa,Nikaweratiya,683,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,21,170,Kumbukwewa,Nikaweratiya,965,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,21,175,Elawaka,Nikaweratiya,948,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,21,180,Magallegama,Nikaweratiya,1340,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,21,185,Millagoda,Nikaweratiya,1571,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,21,190,Nikaweratiya South,Nikaweratiya,1573,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,21,195,Viharagama,Nikaweratiya,896,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,21,200,Danduwawa,Nikaweratiya,610,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,21,205,Pahala Galapitiyagama,Nikaweratiya,955,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,21,210,Tharanagolla,Nikaweratiya,753,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,24,5,Kohombakadawala,Maho,645,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,24,10,Ihalagama,Maho,1027,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,24,15,Pahalagama,Maho,441,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,24,20,Moragaswewa,Maho,757,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,24,25,Konwewa,Maho,832,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,24,30,Yaddigama,Maho,948,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,24,35,Bamunugama,Maho,847,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,24,40,Kirimetiyawa,Maho,1069,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,24,45,Bakmeegahawatta,Maho,816,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,24,50,Karuwalagahawatta,Maho,855,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,24,55,Makaduwawa,Maho,864,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,24,60,Thumbullegama,Maho,953,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,24,65,Hithokadawala,Maho,1130,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,24,70,Thambare,Maho,1088,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,24,75,Liyanagama,Maho,1341,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,24,80,Uduweriya,Maho,746,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,24,85,Maningamuwa,Maho,704,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,24,90,Ipalogama,Maho,968,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,24,95,Thammitagama,Maho,658,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,24,100,Daladagama,Maho,1299,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,24,105,Ullalapola,Maho,1116,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,24,110,Atawarala,Maho,1172,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,24,115,Digana,Maho,953,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,24,120,Moonamalegama,Maho,929,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,24,125,Madurugama,Maho,1019,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,24,130,Mahawa West,Maho,1031,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,24,135,Mahawa East,Maho,872,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,24,140,Nettipalagama,Maho,1178,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,24,145,Divullewa,Maho,1345,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,24,150,Pailigama,Maho,1186,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,24,155,Kattambuwawa,Maho,1178,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,24,160,Deheneggama,Maho,750,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,24,165,Karambe,Maho,1308,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,24,170,Kandubadagama,Maho,721,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,24,175,Embogama,Maho,844,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,24,180,Thalambuwa,Maho,836,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,24,185,Kumbukwewa,Maho,815,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,24,190,Kekunawa,Maho,1146,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,24,195,Rekogama,Maho,1237,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,24,200,Imbulgodayagama,Maho,800,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,24,205,Vilawa,Maho,994,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,24,210,Kumbukwewa,Maho,760,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,24,215,Konwewa,Maho,767,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,24,220,Heenuggala,Maho,673,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,24,225,Kumbukwewa,Maho,1044,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,24,230,Balalla,Maho,905,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,24,235,Pahala Balalla,Maho,976,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,24,240,Thisnampalagama,Maho,1074,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,24,245,Heenukwewa,Maho,833,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,24,250,Gallewa,Maho,1139,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,24,255,Galewewa,Maho,943,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,24,260,Kadambawa,Maho,1170,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,24,265,Metiyakgama,Maho,799,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,24,270,Medagama,Maho,881,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,24,275,Gala Ambagaswewa,Maho,827,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,24,280,Rathmale,Maho,867,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,24,285,Dampitigama,Maho,760,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,24,290,Nagollagama,Maho,780,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,24,295,Thalagalla,Maho,1274,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,24,300,Panwewa,Maho,1277,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,24,305,Balagollagama,Maho,588,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,24,310,Ambagaswewa,Maho,684,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,24,315,Gajaneggama,Maho,1408,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,24,320,Pothuwewa,Maho,864,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,24,325,Katuwannawa,Maho,874,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,24,330,Walpaluwa,Maho,741,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,24,335,Palugaswewa,Maho,939,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,24,340,Mirihanpitigama,Maho,857,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,27,5,Kumbukkadawala,Polpithigama,1209,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,27,10,Thaladapitiya,Polpithigama,1030,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,27,15,Thalawa,Polpithigama,990,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,27,20,Siyambalangamuwa,Polpithigama,807,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,27,25,Bulnewa,Polpithigama,942,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,27,30,Kambuwatawana,Polpithigama,1076,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,27,35,Galgiriyawa,Polpithigama,811,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,27,40,Pohorawatta,Polpithigama,914,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,27,45,Moragollagama,Polpithigama,904,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,27,50,Galahitiyagama,Polpithigama,671,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,27,55,Nikawewa,Polpithigama,552,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,27,60,Ihala Thimbiriyawa,Polpithigama,1107,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,27,65,Mamunugama,Polpithigama,793,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,27,70,Pathirennegama,Polpithigama,1072,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,27,75,Saliyagama,Polpithigama,1023,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,27,80,Serugasyaya,Polpithigama,485,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,27,85,Herathgama,Polpithigama,711,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,27,90,Dambe,Polpithigama,671,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,27,95,Kiribamunegama,Polpithigama,1067,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,27,100,Madagalla,Polpithigama,867,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,27,105,Galagedaragama,Polpithigama,824,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,27,110,Hathigamuwa,Polpithigama,731,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,27,115,Amunakole,Polpithigama,1042,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,27,120,Kumbukulawa,Polpithigama,1578,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,27,125,Pallekele,Polpithigama,1986,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,27,130,Pothuvila,Polpithigama,2334,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,27,135,Rekevula,Polpithigama,863,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,27,140,Bogolla,Polpithigama,737,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,27,145,Polpithigama,Polpithigama,1812,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,27,150,Mal Asna,Polpithigama,871,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,27,155,Meegaswewa,Polpithigama,734,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,27,160,Niyandawanaya,Polpithigama,839,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,27,165,Hathpokuna,Polpithigama,1208,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,27,170,Thalpathwewa,Polpithigama,1131,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,27,175,Koruwawa,Polpithigama,1497,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,27,180,Galtenwewa,Polpithigama,1575,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,27,185,Balagolla,Polpithigama,848,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,27,190,Siyambalawewa,Polpithigama,809,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,27,195,Thalakolawewa,Polpithigama,971,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,27,200,Elagamuwa,Polpithigama,949,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,27,205,Halmillawewa,Polpithigama,1975,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,27,210,Imihaminegama,Polpithigama,715,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,27,215,Angulgamuwa,Polpithigama,1203,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,27,220,Nikawehera,Polpithigama,2654,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,27,225,Kosgaha Ela,Polpithigama,831,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,27,230,Hakwatunawa,Polpithigama,967,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,27,235,Rawa Ela,Polpithigama,905,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,27,240,Dagama,Polpithigama,1003,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,27,245,Indigolla,Polpithigama,678,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,27,250,Dembatagala,Polpithigama,1157,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,27,255,Galketiyagama,Polpithigama,895,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,27,260,Bakmeewewa,Polpithigama,969,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,27,265,Welangolla,Polpithigama,572,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,27,270,Wanduressa,Polpithigama,645,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,27,275,Maeliya North,Polpithigama,1509,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,27,280,Agare,Polpithigama,866,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,27,285,Makulpotha,Polpithigama,588,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,27,290,Thalwehera,Polpithigama,921,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,27,295,Welipitiya,Polpithigama,1548,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,27,300,Morotta,Polpithigama,828,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,27,305,Keralankadawala,Polpithigama,1444,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,27,310,Polgahangoda,Polpithigama,1161,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,27,315,Paragaha Ela,Polpithigama,552,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,27,320,Medakanda,Polpithigama,860,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,27,325,Madahapola,Polpithigama,1463,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,27,330,Uthuruwella,Polpithigama,1063,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,27,335,Rambe,Polpithigama,1526,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,27,340,Maeliya South,Polpithigama,1507,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,27,345,Dekaduwala,Polpithigama,728,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,27,350,Kalugalla,Polpithigama,1388,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,27,355,Ihala Thelambiyawa,Polpithigama,1173,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,27,360,Ambagaswewa,Polpithigama,900,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,27,365,Thalamalgama,Polpithigama,547,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,27,370,Kalawana,Polpithigama,1198,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,27,375,Welidalla,Polpithigama,937,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,27,380,Ponnilawa,Polpithigama,528,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,27,385,Thambuwa,Polpithigama,1619,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,27,390,Henawa,Polpithigama,873,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,27,395,Baddegama,Polpithigama,1432,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,27,400,Hangamuwa,Polpithigama,969,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,27,405,Doraweruwa,Polpithigama,1168,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,27,410,Deegama,Polpithigama,905,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,30,5,Welgala,Ibbagamuwa,1280,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,30,10,Kimbulwana Oya,Ibbagamuwa,978,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,30,15,Nelliya,Ibbagamuwa,700,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,30,20,Diddeniya,Ibbagamuwa,1288,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,30,25,Polkatuwa,Ibbagamuwa,1844,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,30,30,Diggalawatta,Ibbagamuwa,1170,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,30,35,Gurussa,Ibbagamuwa,995,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,30,40,Omaragolla,Ibbagamuwa,1258,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,30,45,Panliyadda,Ibbagamuwa,1989,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,30,50,Nabeta,Ibbagamuwa,1760,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,30,55,Ussawa,Ibbagamuwa,1275,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,30,60,Neerammulla,Ibbagamuwa,1626,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,30,65,Dewagiriya,Ibbagamuwa,976,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,30,70,Katupotha,Ibbagamuwa,657,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,30,75,Kimbulwana Oya Unit 3,Ibbagamuwa,1555,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,30,80,Hipawwa,Ibbagamuwa,764,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,30,85,Thammita,Ibbagamuwa,1356,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,30,90,Thihawa,Ibbagamuwa,1288,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,30,95,Ganegoda,Ibbagamuwa,1392,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,30,100,Lenawa,Ibbagamuwa,814,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,30,105,Bandipola,Ibbagamuwa,1014,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,30,110,Pitipahamuna,Ibbagamuwa,1020,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,30,115,Medamulla,Ibbagamuwa,600,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,30,120,Diyathure,Ibbagamuwa,1421,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,30,125,Megodadiyathure,Ibbagamuwa,238,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,30,130,Ragedara,Ibbagamuwa,1774,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,30,135,Kendawala,Ibbagamuwa,2053,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,30,140,Mahagama,Ibbagamuwa,766,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,30,145,Puswellegama,Ibbagamuwa,512,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,30,150,Karandagolla,Ibbagamuwa,1697,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,30,155,Kahatawela,Ibbagamuwa,1124,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,30,160,Neketta,Ibbagamuwa,863,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,30,165,Godarathmale,Ibbagamuwa,405,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,30,170,Pudukkulama,Ibbagamuwa,724,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,30,175,Manapaya,Ibbagamuwa,521,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,30,180,Doluwa,Ibbagamuwa,675,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,30,185,Wewalagama,Ibbagamuwa,1026,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,30,190,Deeyawa,Ibbagamuwa,842,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,30,195,Aragama,Ibbagamuwa,928,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,30,200,Nindapella,Ibbagamuwa,821,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,30,205,Ihala Gokarella,Ibbagamuwa,1069,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,30,210,Medagampola,Ibbagamuwa,889,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,30,215,Kandegedara,Ibbagamuwa,859,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,30,220,Ambanpola,Ibbagamuwa,1530,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,30,225,Meddeketiya,Ibbagamuwa,617,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,30,230,Siyambalawehera,Ibbagamuwa,1752,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,30,235,Daramitipola,Ibbagamuwa,1086,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,30,240,Hiddana,Ibbagamuwa,790,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,30,245,Godagama,Ibbagamuwa,704,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,30,250,Kiribamuna,Ibbagamuwa,1041,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,30,255,Periyakadu Nelawa,Ibbagamuwa,1389,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,30,260,Peddawa,Ibbagamuwa,1054,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,30,265,Muruthawa,Ibbagamuwa,1101,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,30,270,Kanduluwa,Ibbagamuwa,1934,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,30,275,Ipalawa,Ibbagamuwa,2261,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,30,280,Polgolla,Ibbagamuwa,1484,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,30,285,Udathammita,Ibbagamuwa,1069,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,30,290,Medagedara,Ibbagamuwa,1340,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,30,295,Thalgodapitiya,Ibbagamuwa,2086,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,30,300,Ibbagamuwa,Ibbagamuwa,1706,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,30,305,Dehelgamuwa,Ibbagamuwa,1519,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,30,310,Mahamookalanyaya,Ibbagamuwa,1094,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,30,315,Bogamuwa,Ibbagamuwa,778,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,30,320,Hangamuwa,Ibbagamuwa,1272,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,30,325,Wadupola,Ibbagamuwa,906,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,30,330,Pannala,Ibbagamuwa,1839,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,30,335,Udawela,Ibbagamuwa,2557,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,30,340,Kirindigalla,Ibbagamuwa,1815,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,30,345,Henegedara,Ibbagamuwa,1824,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,30,350,Madigedethilianga,Ibbagamuwa,1953,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,30,355,Galketigama,Ibbagamuwa,2042,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,30,360,Bakmeegolla,Ibbagamuwa,2728,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,30,365,Kumbulanga,Ibbagamuwa,2195,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,30,370,Nembilikumbura,Ibbagamuwa,1895,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,33,5,Digankonwewa,Ganewatta,832,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,33,10,Weragala,Ganewatta,746,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,33,15,Thimbiriwewa,Ganewatta,743,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,33,20,Kekulawala,Ganewatta,235,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,33,25,Divulwewa,Ganewatta,527,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,33,30,Pothuwagonna,Ganewatta,721,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,33,35,Kuda Uyangalla,Ganewatta,629,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,33,40,Uyangalla,Ganewatta,1140,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,33,45,Kalatuwagama,Ganewatta,938,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,33,50,Aluthgama,Ganewatta,1144,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,33,55,Seerangoda,Ganewatta,832,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,33,60,Thambagalla,Ganewatta,1887,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,33,65,Pannawa,Ganewatta,1247,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,33,70,Nelawa,Ganewatta,1349,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,33,75,Makulmade,Ganewatta,690,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,33,80,Neeraviya,Ganewatta,2003,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,33,85,Waduwawa,Ganewatta,885,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,33,90,Santhanagama,Ganewatta,1555,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,33,95,Kumbukgete,Ganewatta,1176,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,33,100,Hettigama,Ganewatta,1356,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,33,105,Boraluwa,Ganewatta,1053,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,33,110,Nikagolla,Ganewatta,1203,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,33,115,Thittawella,Ganewatta,1104,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,33,120,Jahapagama,Ganewatta,702,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,33,125,Neriyawa,Ganewatta,1329,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,33,130,Arankele,Ganewatta,658,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,33,135,Thittawelgala,Ganewatta,1779,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,33,140,Nikadalupotha,Ganewatta,1539,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,33,145,Hiripitiya,Ganewatta,1365,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,33,150,Hidawewa,Ganewatta,743,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,33,155,Nelumpathgama,Ganewatta,339,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,33,160,Malagamuwa,Ganewatta,884,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,33,165,Othuwela,Ganewatta,935,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,33,170,Moragolla,Ganewatta,1378,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,33,175,Hunupola,Ganewatta,817,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,33,180,Wegolla,Ganewatta,1139,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,33,185,Makulwewa,Ganewatta,920,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,33,190,Thanthirigama,Ganewatta,652,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,33,195,Kirindiwelmada / Galagedara,Ganewatta,1586,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,33,200,Seeradunna,Ganewatta,881,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,33,205,Kanawa,Ganewatta,968,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,33,210,Pothuvila,Ganewatta,822,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,36,5,Halmillewa,Wariyapola,1067,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,36,10,Thennakongama,Wariyapola,846,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,36,15,Kelegama,Wariyapola,1070,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,36,20,Konotta,Wariyapola,1029,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,36,25,Ebawalapitiya,Wariyapola,1246,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,36,30,Mellapotta,Wariyapola,1220,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,36,35,Wanduressa Welgala,Wariyapola,816,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,36,40,Walpaluwa,Wariyapola,1013,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,36,45,Minuwangete,Wariyapola,1328,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,36,50,Nelliya,Wariyapola,570,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,36,55,Deegithawa,Wariyapola,1432,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,36,60,Karagaswewa,Wariyapola,950,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,36,65,Wanduressa,Wariyapola,1029,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,36,70,Karandawetiya,Wariyapola,689,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,36,75,Ethawa,Wariyapola,1714,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,36,80,Welawa,Wariyapola,697,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,36,85,Rabukana,Wariyapola,649,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,36,90,Avulegama,Wariyapola,1033,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,36,95,Bayawa,Wariyapola,1386,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,36,100,Muwanwellegedara,Wariyapola,834,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,36,105,Magulagama,Wariyapola,1340,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,36,110,Divulakele,Wariyapola,1014,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,36,115,Werella,Wariyapola,1748,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,36,120,Naramana,Wariyapola,1609,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,36,125,Thambarawa,Wariyapola,1052,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,36,130,Pothuwewa,Wariyapola,360,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,36,135,Netiya,Wariyapola,1270,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,36,140,Thissawa,Wariyapola,624,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,36,145,Amunugama,Wariyapola,1345,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,36,150,Goluwawa,Wariyapola,896,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,36,155,Kithulwehera,Wariyapola,1466,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,36,160,Ipalawa,Wariyapola,1246,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,36,165,Mamunuwa,Wariyapola,1784,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,36,170,Padeniya,Wariyapola,1286,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,36,175,Madatuwa,Wariyapola,1527,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,36,180,Pattalegedara,Wariyapola,924,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,36,185,Mirihanegama,Wariyapola,774,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,36,190,Nabadawewa,Wariyapola,752,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,36,195,Kahagolla,Wariyapola,830,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,36,200,Habarawa,Wariyapola,1062,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,36,205,Ambakadawara,Wariyapola,1011,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,36,210,Pennithawa,Wariyapola,1126,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,36,215,Hettigedara,Wariyapola,795,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,36,220,Medagama,Wariyapola,1133,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,36,225,Ginipendegama,Wariyapola,1817,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,36,230,Wariyapola,Wariyapola,2496,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,36,235,Rathmale,Wariyapola,1246,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,36,240,Piyumgalla,Wariyapola,1092,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,36,245,Elavitigama,Wariyapola,1249,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,36,250,Wewagedara,Wariyapola,1928,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,36,255,Randeniya,Wariyapola,1147,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,36,260,Werapola,Wariyapola,2159,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,36,265,Horombuwa,Wariyapola,1409,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,36,270,Vilakatupotha,Wariyapola,1497,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,36,275,Embawa,Wariyapola,805,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,36,280,Malwana,Wariyapola,2051,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,39,5,Hathalawa,Kobeigane,1197,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,39,10,Makeliyawa,Kobeigane,1542,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,39,15,Mawathagama,Kobeigane,1120,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,39,20,Hengamuwa,Kobeigane,1218,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,39,25,Waduressa,Kobeigane,1083,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,39,30,Wannigama,Kobeigane,1259,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,39,35,Vithikuliya,Kobeigane,1630,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,39,40,Beddegama,Kobeigane,1315,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,39,45,Pubbiliya,Kobeigane,1064,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,39,50,Kadaththawa,Kobeigane,1159,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,39,55,Amunukole,Kobeigane,1051,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,39,60,Kithagama,Kobeigane,794,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,39,65,Thelahera,Kobeigane,1187,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,39,70,Assedduma,Kobeigane,936,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,39,75,Leekolawewa,Kobeigane,850,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,39,80,Kahatagaswewa,Kobeigane,920,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,39,85,Welpothuwewa,Kobeigane,2014,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,39,90,Boraluwewa,Kobeigane,1182,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,39,95,Maulla,Kobeigane,913,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,39,100,Beliwewa,Kobeigane,1001,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,39,105,Bakunawala,Kobeigane,895,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,39,110,Alahenegama,Kobeigane,637,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,39,115,Aralugaswewa,Kobeigane,1097,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,39,120,Walaswewa,Kobeigane,983,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,39,125,Pannawa,Kobeigane,2730,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,39,130,Galatabendiwewa,Kobeigane,1133,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,39,135,Bamunugama,Kobeigane,1406,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,39,140,Hirigolla,Kobeigane,1150,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,39,145,Kobeigane,Kobeigane,1112,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,39,150,Holambalewa,Kobeigane,1056,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,39,155,Halmillakotuwa,Kobeigane,1349,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,39,160,Kattapitiya,Kobeigane,926,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,39,165,Baladora,Kobeigane,1097,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,39,170,Midellawa,Kobeigane,929,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,39,175,Hindagahawewa,Kobeigane,734,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,42,5,Molaeliya,Bingiriya,999,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,42,10,Getulawa,Bingiriya,1866,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,42,15,Pahala Thalampola,Bingiriya,1264,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,42,20,Ihala Konkandawala,Bingiriya,1763,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,42,25,Bandarigalgoda,Bingiriya,1052,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,42,30,Manelembuwa,Bingiriya,1152,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,42,35,Pahala Kiniyama,Bingiriya,852,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,42,40,Kiniyama East,Bingiriya,1017,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,42,45,Kiniyama West,Bingiriya,1943,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,42,50,Puwakgahakadawala,Bingiriya,1074,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,42,55,Weerapokuna,Bingiriya,1128,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,42,60,Koshenagara,Bingiriya,1185,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,42,65,Ihala Galwewa,Bingiriya,879,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,42,70,Pahala Galwewa,Bingiriya,1172,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,42,75,Urapotta,Bingiriya,970,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,42,80,Brahmanayagama,Bingiriya,509,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,42,85,Hendiyapola,Bingiriya,1096,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,42,90,Karandanayagama,Bingiriya,1511,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,42,95,Kosagama,Bingiriya,1156,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,42,100,Wanduressa,Bingiriya,1195,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,42,105,Pahala Koswatta,Bingiriya,775,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,42,110,Maunawa,Bingiriya,1098,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,42,115,Bowatta,Bingiriya,1750,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,42,120,Panawewa,Bingiriya,1719,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,42,125,Mookalanhena,Bingiriya,2194,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,42,130,Murukandiya,Bingiriya,713,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,42,135,Bingiriya,Bingiriya,1190,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,42,140,Vilattawa,Bingiriya,1269,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,42,145,Aluthgama,Bingiriya,1831,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,42,150,Ihala Kalugama,Bingiriya,1630,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,42,155,Wellarawa,Bingiriya,1856,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,42,160,Bakmeeruppa,Bingiriya,1534,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,42,165,Hiruwalpola,Bingiriya,1170,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,42,170,Kaduruwewa,Bingiriya,2498,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,42,175,Horagasagara,Bingiriya,1221,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,42,180,Ihala Kadigamuwa,Bingiriya,2594,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,42,185,Ihala Koswatta,Bingiriya,2058,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,42,190,Nithalawa,Bingiriya,1369,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,42,195,Kudakalawa,Bingiriya,1105,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,42,200,Tharana,Bingiriya,1321,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,42,205,Konkadawala,Bingiriya,1525,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,42,210,Hamannapahuwa,Bingiriya,974,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,42,215,Kurundupotha,Bingiriya,1376,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,42,220,Madulupitiya,Bingiriya,807,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,42,225,Udawela,Bingiriya,1412,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,42,230,Meladeniya,Bingiriya,684,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,42,235,Padiwela,Bingiriya,1129,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,42,240,Kelegedara,Bingiriya,851,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,42,245,Thorabichchiya,Bingiriya,757,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,42,250,Heenpannawa,Bingiriya,1003,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,42,255,Pahala Kadigamuwa,Bingiriya,961,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,42,260,Pahala Mandakondana,Bingiriya,567,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,45,5,Kahatavila,Panduwasnuwara West,1028,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,45,10,Madaina,Panduwasnuwara West,938,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,45,15,Dothella,Panduwasnuwara West,1271,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,45,20,Ganegama,Panduwasnuwara West,794,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,45,25,Mandapola,Panduwasnuwara West,1259,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,45,30,Konwewa,Panduwasnuwara West,1584,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,45,35,Rambewa,Panduwasnuwara West,760,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,45,40,Madulla,Panduwasnuwara West,819,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,45,45,Wadumunna,Panduwasnuwara West,1166,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,45,50,Akurana,Panduwasnuwara West,966,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,45,55,Yodhayakanda,Panduwasnuwara West,582,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,45,60,Udagama,Panduwasnuwara West,951,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,45,65,Karandawa,Panduwasnuwara West,779,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,45,70,Pallegama,Panduwasnuwara West,939,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,45,75,Divulwewa,Panduwasnuwara West,763,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,45,80,Girathalana,Panduwasnuwara West,1263,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,45,85,Nikapitiya,Panduwasnuwara West,1317,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,45,90,Othegama,Panduwasnuwara West,949,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,45,95,Diggalagedara,Panduwasnuwara West,995,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,45,100,Dorabavila,Panduwasnuwara West,1081,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,45,105,Nallura,Panduwasnuwara West,1277,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,45,110,Palugaswewa,Panduwasnuwara West,1279,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,45,115,Madige Midiyala,Panduwasnuwara West,3245,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,45,120,Midiyala,Panduwasnuwara West,1708,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,45,125,Hindagahawewa,Panduwasnuwara West,980,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,45,130,Hammaliya,Panduwasnuwara West,1477,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,45,135,Bandara Koswatta,Panduwasnuwara West,998,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,45,140,Hathapola,Panduwasnuwara West,915,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,45,145,Kadawalagedara,Panduwasnuwara West,1548,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,45,150,Panduwasnuwara,Panduwasnuwara West,1057,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,45,155,Kotambapitiya,Panduwasnuwara West,1481,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,45,160,Hettipola,Panduwasnuwara West,1505,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,45,165,Dolahomuna,Panduwasnuwara West,1150,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,45,170,Munihirigama,Panduwasnuwara West,978,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,45,175,Kevitiya,Panduwasnuwara West,842,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,45,180,Pepolegama,Panduwasnuwara West,635,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,45,185,Hanthihawa,Panduwasnuwara West,1003,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,45,190,Barampola,Panduwasnuwara West,1040,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,45,195,Hettigama,Panduwasnuwara West,846,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,45,200,Ehetumulla,Panduwasnuwara West,1012,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,45,205,Kurundu Kumbura,Panduwasnuwara West,1726,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,45,210,Bogolla,Panduwasnuwara West,1012,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,45,215,Bamunumulla,Panduwasnuwara West,800,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,45,220,Meegaspitiya,Panduwasnuwara West,713,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,45,225,Yayegedara,Panduwasnuwara West,1068,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,45,226,Moragolla,Panduwasnuwara West,846,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,45,227,Rideekanda,Panduwasnuwara West,1171,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,45,228,Thengodagedara,Panduwasnuwara West,636,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,45,230,Tekewa,Panduwasnuwara West,841,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,45,235,Rittadeniya,Panduwasnuwara West,724,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,45,240,Jayasiripura,Panduwasnuwara West,955,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,45,245,Pihimbiya,Panduwasnuwara West,600,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,45,250,Rathmale,Panduwasnuwara West,1101,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,45,255,Nagollagoda,Panduwasnuwara West,735,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,45,260,Ambagahagedara,Panduwasnuwara West,701,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,45,265,Dahanekgedara,Panduwasnuwara West,1191,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,45,270,Ebogedara,Panduwasnuwara West,733,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,45,275,Doratiyagedara,Panduwasnuwara West,813,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,45,280,Akarawatta,Panduwasnuwara West,1000,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,45,285,Malwanegedara,Panduwasnuwara West,852,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,45,290,Moonamaldeniya,Panduwasnuwara West,490,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,45,295,Kamburapola,Panduwasnuwara West,1129,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,45,300,Pahala Gomugomuwa,Panduwasnuwara West,1168,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,45,305,Ihala Gomugomuwa,Panduwasnuwara West,1019,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,45,310,Hidiyamulla,Panduwasnuwara West,1298,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,45,315,Karagahagedara,Panduwasnuwara West,1739,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,45,320,Epaladeniya,Panduwasnuwara West,945,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,48,20,Medagama,Panduwasnuwara East,811,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,48,25,Kosdeniya,Panduwasnuwara East,781,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,48,30,Wilbagedara,Panduwasnuwara East,809,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,48,35,Hanwella,Panduwasnuwara East,771,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,48,40,Palavitiya,Panduwasnuwara East,807,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,48,45,Kolambagama,Panduwasnuwara East,950,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,48,50,Gallehepitiya,Panduwasnuwara East,1664,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,48,55,Ranorawa,Panduwasnuwara East,1182,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,48,60,Katumuluwa,Panduwasnuwara East,917,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,48,65,Maveehena,Panduwasnuwara East,869,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,48,70,Rathmalla,Panduwasnuwara East,1007,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,48,75,Dunupotha,Panduwasnuwara East,1079,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,48,80,Beddegama,Panduwasnuwara East,654,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,48,85,Thissawa,Panduwasnuwara East,940,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,48,90,Nelibewa,Panduwasnuwara East,498,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,48,95,Dematawa,Panduwasnuwara East,671,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,48,100,Kanduboda,Panduwasnuwara East,1213,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,48,105,Henegedara,Panduwasnuwara East,793,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,48,110,Magulagama,Panduwasnuwara East,1001,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,48,115,Angamuwa,Panduwasnuwara East,1072,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,48,120,Anukkanhena,Panduwasnuwara East,918,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,48,125,Moragane,Panduwasnuwara East,959,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,48,130,Kanapothuhera,Panduwasnuwara East,579,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,48,135,Kanogama,Panduwasnuwara East,565,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,48,140,Kandegedara,Panduwasnuwara East,541,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,48,145,Galagedara,Panduwasnuwara East,768,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,48,150,Adukkane,Panduwasnuwara East,817,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,48,155,Udugampalagedara,Panduwasnuwara East,429,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,48,160,Weliwehera,Panduwasnuwara East,900,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,48,165,Gonnawa,Panduwasnuwara East,1684,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,48,170,Bodhimulla,Panduwasnuwara East,857,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,48,175,Nindawela,Panduwasnuwara East,776,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,48,180,Wijaya Udagama,Panduwasnuwara East,752,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,48,185,Wetehepitiya,Panduwasnuwara East,760,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,48,190,Hindawa,Panduwasnuwara East,1134,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,48,195,Kanoyaya,Panduwasnuwara East,862,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,49,5,Erihabe,Bamunakotuwa,714,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,49,10,Panawa,Bamunakotuwa,664,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,49,15,Pahala Imiyangoda,Bamunakotuwa,914,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,49,20,Walpola,Bamunakotuwa,1494,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,49,25,Mahakeliya,Bamunakotuwa,1650,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,49,30,Kelimune,Bamunakotuwa,2889,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,49,35,Nathagane,Bamunakotuwa,666,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,49,40,Kadiharaya,Bamunakotuwa,1498,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,49,45,Bamunakotuwa,Bamunakotuwa,1020,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,49,50,Munamale,Bamunakotuwa,807,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,49,55,Thalgahagama,Bamunakotuwa,1206,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,49,60,Ganthiriyawa,Bamunakotuwa,778,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,49,65,Panakaduwa,Bamunakotuwa,873,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,49,70,Pahala Kolamunna,Bamunakotuwa,1072,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,49,75,Wathukana,Bamunakotuwa,1045,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,49,80,Nelunkanuwa,Bamunakotuwa,1064,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,49,85,Weudagama,Bamunakotuwa,403,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,49,90,Panagamuwa,Bamunakotuwa,873,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,49,95,Panadare,Bamunakotuwa,702,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,49,100,Walaliya,Bamunakotuwa,1760,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,49,105,Kedapath Vehera,Bamunakotuwa,1251,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,49,110,Rukattane,Bamunakotuwa,450,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,49,115,Bogoda,Bamunakotuwa,767,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,49,120,Hanhamunawa,Bamunakotuwa,2029,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,49,125,Nawagatta,Bamunakotuwa,1464,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,49,130,Mirihampitiya,Bamunakotuwa,1445,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,49,135,Henegedara,Bamunakotuwa,1728,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,49,140,Dampitiya,Bamunakotuwa,693,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,49,145,Ethanawatta,Bamunakotuwa,588,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,49,150,Wedanda,Bamunakotuwa,1214,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,49,155,Pallawa Dampitiya,Bamunakotuwa,932,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,49,160,Demataluwa,Bamunakotuwa,1858,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,49,165,Kanotuwa,Bamunakotuwa,1330,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,49,170,Siwallawagedara,Bamunakotuwa,351,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,49,175,Homathagama,Bamunakotuwa,565,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,49,180,Divulgaspitiya,Bamunakotuwa,685,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,51,5,Wilgamdematawa,Maspotha,1052,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,51,10,Gonagama,Maspotha,1341,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,51,15,Rekawa,Maspotha,863,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,51,20,Pimburuwellegama,Maspotha,477,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,51,25,Galagedara,Maspotha,934,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,51,30,Minhettiya,Maspotha,720,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,51,35,Hanwella,Maspotha,817,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,51,40,Maragama,Maspotha,592,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,51,45,Wegolla,Maspotha,545,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,51,50,Oggamuwa,Maspotha,1149,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,51,55,Thisnampola,Maspotha,568,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,51,60,Kudagalgamuwa,Maspotha,1136,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,51,65,Gane Kolaniya,Maspotha,831,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,51,70,Kidapola,Maspotha,1603,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,51,75,Demalussa,Maspotha,485,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,51,80,Maspotha,Maspotha,1841,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,51,85,Rathkarawwa,Maspotha,2004,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,51,90,Mapegamuwa,Maspotha,688,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,51,95,Dahigamuwa,Maspotha,958,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,51,100,Siyambalangamuwa,Maspotha,1744,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,51,105,Gurulepola,Maspotha,1305,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,51,110,Pellandeniya,Maspotha,1628,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,51,115,Hettigedara,Maspotha,3868,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,51,120,Wewagedara,Maspotha,1055,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,51,125,Kalahogedara,Maspotha,1860,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,51,130,Maveedalupotha,Maspotha,1826,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,51,135,Udabadalawa,Maspotha,1177,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,51,140,Thiththawella,Maspotha,1683,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,51,145,Udadigana,Maspotha,656,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,51,150,Yanthampalawa,Maspotha,1024,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,51,155,Kavudawatta,Maspotha,1175,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,51,160,Aswedduma,Maspotha,3079,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,51,165,Dematagahapelessa,Maspotha,1189,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,54,5,Kalatuwa Pelessa,Kurunegala,664,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,54,10,Seeradunna,Kurunegala,739,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,54,15,Seruwawa,Kurunegala,886,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,54,20,Pubbowa,Kurunegala,841,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,54,25,Thalvita,Kurunegala,1011,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,54,30,Waraddana,Kurunegala,974,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,54,35,Pahala Waraddana,Kurunegala,1144,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,54,40,Rangama,Kurunegala,1272,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,54,45,Wellawa,Kurunegala,1703,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,54,50,Ginikarawa,Kurunegala,1283,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,54,55,Pahala Hadirawalana,Kurunegala,1027,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,54,60,Thalatuwa,Kurunegala,1096,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,54,65,Rikillagamuwa,Kurunegala,1166,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,54,70,Dematagolla,Kurunegala,795,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,54,75,Budanapitiya,Kurunegala,1903,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,54,80,Hadirawalana Ihala,Kurunegala,1044,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,54,85,Mahakandegama,Kurunegala,831,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,54,90,Alakoladeniya,Kurunegala,1817,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,54,95,Bamunugedara,Kurunegala,2951,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,54,100,Kurunegala Town - North East,Kurunegala,3401,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,54,105,Kurunegala Town - North,Kurunegala,1354,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,54,110,Gangoda,Kurunegala,1858,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,54,115,Vilgoda,Kurunegala,1526,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,54,120,Heraliyawala,Kurunegala,2458,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,54,125,Bamunawala,Kurunegala,3865,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,54,130,Malkaduwawa,Kurunegala,2483,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,54,135,Malkaduwawa South,Kurunegala,1502,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,54,140,Malkaduwawa North,Kurunegala,1972,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,54,145,Kurunegala Town - West,Kurunegala,4649,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,54,150,Iluppugedara,Kurunegala,3422,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,54,155,Kurunegala Town - Central,Kurunegala,1156,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,54,160,Kurunegala Town - Bazaar,Kurunegala,196,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,54,165,Gettuwana,Kurunegala,1670,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,54,170,Kurunegala Town - East,Kurunegala,1701,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,54,175,Theliyagonna,Kurunegala,2927,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,54,180,Udawalpola,Kurunegala,1261,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,54,185,Kurunegala Town - South,Kurunegala,2386,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,54,190,Veherabenda,Kurunegala,1766,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,54,195,Henamulla,Kurunegala,1446,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,54,200,Wehera East,Kurunegala,1488,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,54,205,Wehera West,Kurunegala,1531,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,54,210,Akaragana North,Kurunegala,929,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,54,215,Wanduragala,Kurunegala,861,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,54,220,Rathgalla,Kurunegala,1606,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,54,225,Boyagane,Kurunegala,1363,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,54,230,Akaragana South,Kurunegala,1456,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,54,235,Vilbawa,Kurunegala,1645,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,54,240,Nailiya,Kurunegala,2080,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,54,245,Madithiyawala,Kurunegala,2800,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,54,250,Thorawathura,Kurunegala,1612,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,54,255,Mathawa,Kurunegala,2400,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,54,260,Attanapitiya,Kurunegala,819,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,54,265,Pahala Thalampitiya,Kurunegala,841,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,54,270,Kudumbuwa,Kurunegala,1422,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,57,5,Meddegama West,Mallawapitiya,1153,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,57,10,Udagama,Mallawapitiya,947,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,57,15,Pillawa,Mallawapitiya,1814,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,57,20,Hengawa,Mallawapitiya,1089,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,57,25,Narampola,Mallawapitiya,1540,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,57,30,Ranawana,Mallawapitiya,1197,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,57,35,Kahatapitiya,Mallawapitiya,770,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,57,40,Meddegama East,Mallawapitiya,797,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,57,45,Maraluwawa,Mallawapitiya,2088,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,57,50,Pahala Gattuwana,Mallawapitiya,1358,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,57,55,Thorayaya,Mallawapitiya,3671,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,57,60,Kuda Kowana,Mallawapitiya,1673,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,57,65,Kowana,Mallawapitiya,1038,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,57,70,Denagamuwa,Mallawapitiya,1202,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,57,75,Yaggapitiya,Mallawapitiya,576,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,57,80,Mehiella North,Mallawapitiya,2112,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,57,85,Hewana,Mallawapitiya,2485,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,57,90,Uyandana,Mallawapitiya,1598,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,57,95,Mehiella South,Mallawapitiya,1931,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,57,100,Mallawapitiya,Mallawapitiya,4943,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,57,105,Millawa,Mallawapitiya,3465,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,57,110,Kolapelalikanda,Mallawapitiya,1544,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,57,115,Doratiyawa,Mallawapitiya,2069,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,57,120,Messagammana,Mallawapitiya,801,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,57,125,Hewapola,Mallawapitiya,1567,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,57,130,Manel Oluwa,Mallawapitiya,731,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,57,135,Walpolakanda North,Mallawapitiya,457,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,57,140,Walpolakanda South,Mallawapitiya,573,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,57,145,Indulgoda,Mallawapitiya,985,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,57,150,Konpala,Mallawapitiya,962,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,57,155,Dembepola,Mallawapitiya,665,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,57,160,Bodhigama,Mallawapitiya,611,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,57,165,Thiragama,Mallawapitiya,1034,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,57,170,Bogamuwa,Mallawapitiya,1118,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,57,175,Werawella,Mallawapitiya,624,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,57,180,Indulgodakanda,Mallawapitiya,1494,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,57,185,Morathenna,Mallawapitiya,518,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,57,190,Katupitiya North,Mallawapitiya,738,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,57,195,Katupitiya South,Mallawapitiya,916,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,57,200,Ihala Thalampitiya,Mallawapitiya,888,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,57,205,Wattegedara,Mallawapitiya,959,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,57,210,Koralegedara,Mallawapitiya,711,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,57,215,Mahagama,Mallawapitiya,1028,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,57,220,Belgoda,Mallawapitiya,777,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,57,225,Belgoda Kanda,Mallawapitiya,274,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,60,5,Kongaswala,Mawathagama,1724,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,60,10,Barandana,Mawathagama,1084,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,60,15,Wewagedara,Mawathagama,894,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,60,20,Etagahawela,Mawathagama,1329,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,60,25,Galapitamulla,Mawathagama,1774,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,60,30,Hidagolla,Mawathagama,1342,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,60,35,Udanagama,Mawathagama,536,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,60,40,Tharapotha,Mawathagama,1233,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,60,45,Tigola,Mawathagama,1007,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,60,50,Arampola Watta North,Mawathagama,867,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,60,55,Arampola Watta South,Mawathagama,808,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,60,60,Ellagonna,Mawathagama,511,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,60,65,Pothubowa,Mawathagama,748,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,60,70,Madawa,Mawathagama,1802,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,60,75,Kanduboda,Mawathagama,640,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,60,80,Kahandawelipotha,Mawathagama,1480,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,60,85,Maswewa,Mawathagama,864,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,60,90,Pilessa Ihalagama,Mawathagama,931,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,60,95,Pilessa Pahalagama,Mawathagama,574,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,60,100,Henepola,Mawathagama,1021,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,60,105,Maralanda,Mawathagama,1373,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,60,110,Arampola,Mawathagama,1268,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,60,115,Delgolla Watta North,Mawathagama,1696,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,60,120,Nawa Pothubowa,Mawathagama,1021,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,60,125,Welikumbura,Mawathagama,1166,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,60,130,Ilukewela North,Mawathagama,1863,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,60,135,Mawathagama,Mawathagama,2907,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,60,140,Delgolla Watta South,Mawathagama,841,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,60,145,Mawathagama North,Mawathagama,1328,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,60,150,Mee/Pallegama East,Mawathagama,715,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,60,155,Bulathwatta,Mawathagama,319,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,60,160,Rathneggama,Mawathagama,564,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,60,165,Yatiwala,Mawathagama,387,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,60,170,Mee/ Pallegama West,Mawathagama,865,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,60,175,Mee/ Medagamgoda,Mawathagama,350,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,60,180,Mee/ Wambugamgoda,Mawathagama,551,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,60,185,Mawathagama West,Mawathagama,550,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,60,190,Samodagama,Mawathagama,541,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,60,195,Ilukewela South,Mawathagama,1134,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,60,200,Ihala Weligepola,Mawathagama,2354,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,60,205,Akade,Mawathagama,624,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,60,210,Waraddana,Mawathagama,831,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,60,215,Wadiyagoda,Mawathagama,1076,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,60,220,Bandaragala,Mawathagama,1569,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,60,225,Singhapura,Mawathagama,1581,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,60,230,Paragahadeniya,Mawathagama,2582,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,60,235,Delpaddana,Mawathagama,898,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,60,240,Kotikapala,Mawathagama,954,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,60,245,Kotikapola Ihalagama,Mawathagama,848,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,60,250,Mawathagama South,Mawathagama,1564,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,60,255,Meddegamgoda,Mawathagama,592,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,60,260,Mee/Udagama,Mawathagama,1512,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,60,265,Gonagaldeniya,Mawathagama,421,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,60,270,Gonagala,Mawathagama,656,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,60,275,Dunukewatta,Mawathagama,848,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,60,280,Kalugamuwa,Mawathagama,816,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,60,285,Watareka,Mawathagama,1341,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,60,290,Katugampalagedara,Mawathagama,564,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,60,295,Kahapathwala North,Mawathagama,816,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,60,300,Malandeniya,Mawathagama,1129,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,60,305,Kahapathwala,Mawathagama,1172,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,60,310,Hettipola,Mawathagama,865,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,60,315,Boyagoda,Mawathagama,571,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,60,320,Udakottamulla,Mawathagama,708,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,60,325,Metibokka,Mawathagama,727,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,60,330,Kossinna,Mawathagama,501,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,60,335,Eriminna,Mawathagama,521,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,60,340,Uda Inguruwatta,Mawathagama,370,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,60,345,Kandehena,Mawathagama,424,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,60,350,Uggalpaya,Mawathagama,531,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,60,355,Halwahala,Mawathagama,293,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,5,Paragaswewa,Rideegama,470,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,10,Adapola,Rideegama,1083,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,15,Udakendawala,Rideegama,865,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,20,Katiyawa,Rideegama,1101,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,25,Udahena,Rideegama,767,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,30,Wanduressa,Rideegama,1002,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,35,Meepitiya,Rideegama,651,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,40,Kanugolla,Rideegama,858,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,45,Koswatta,Rideegama,981,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,50,Dodangahakotuwa,Rideegama,366,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,55,Wegama,Rideegama,856,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,60,Gopallawa,Rideegama,794,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,65,Rathvita,Rideegama,793,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,70,Balawattala,Rideegama,1826,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,75,Udattapola Pahala,Rideegama,867,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,80,Ihala Udattapola,Rideegama,756,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,85,Kotuhena,Rideegama,1037,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,90,Kelemulla,Rideegama,719,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,95,Nithulpitiya,Rideegama,785,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,100,Kandupalatha,Rideegama,557,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,105,Diniminiyathenna,Rideegama,990,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,110,Minirangama,Rideegama,951,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,115,Alakolamada,Rideegama,801,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,120,Korossa,Rideegama,2002,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,125,Dodamgaslanda,Rideegama,536,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,130,Kothalawalagama,Rideegama,1162,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,135,Nuwarayaya,Rideegama,1049,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,140,Lihiniwehera,Rideegama,2022,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,145,Wewegedara,Rideegama,1573,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,150,Rambukandana,Rideegama,1803,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,155,Warakawehera,Rideegama,1480,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,160,Rideegama,Rideegama,1502,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,165,Madithiyawa,Rideegama,977,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,170,Thelambugalla,Rideegama,1423,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,175,Reddagoda,Rideegama,932,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,180,Pallehorombuwa,Rideegama,913,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,185,Ginihiriya,Rideegama,1139,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,190,Palleyaya,Rideegama,827,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,195,Kahahena,Rideegama,713,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,200,Udahorombuwa,Rideegama,579,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,205,Jankure,Rideegama,314,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,210,Rambadagalla,Rideegama,2087,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,215,Nahalla,Rideegama,1719,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,220,Olagama,Rideegama,559,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,225,Morathiha,Rideegama,987,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,230,Hunugalkadulla,Rideegama,1129,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,235,Kavisigamuwa,Rideegama,1162,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,240,Doranepola,Rideegama,444,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,245,Hunupolagedara,Rideegama,865,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,250,Kukurumahana,Rideegama,725,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,255,Dedurunadeegama,Rideegama,572,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,260,Karandagolla,Rideegama,898,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,265,Ambakote,Rideegama,851,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,270,Kosgollepola,Rideegama,595,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,275,Kandepola,Rideegama,156,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,280,Gabadagama,Rideegama,300,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,285,Kandegedara,Rideegama,758,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,290,Haliyamulla,Rideegama,1466,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,295,Welikanda,Rideegama,370,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,300,Kithulwala,Rideegama,494,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,305,Delvita,Rideegama,907,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,310,Goraka Ela,Rideegama,429,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,315,Pallekanda,Rideegama,772,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,320,Kalugahathenna,Rideegama,400,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,325,Kiribathgalla,Rideegama,699,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,330,Bambaragahakanda,Rideegama,566,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,335,Kithulgolla,Rideegama,390,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,340,Eriyagolla,Rideegama,889,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,345,Gurumada,Rideegama,642,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,350,Polwatta,Rideegama,1041,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,355,Panagamuwa,Rideegama,625,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,360,Pitiyegedara,Rideegama,768,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,365,Hadiramulla,Rideegama,1671,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,370,Ogodapola,Rideegama,1167,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,375,Ranthetikanda,Rideegama,272,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,380,Gonamada,Rideegama,328,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,385,Buluwalakanda,Rideegama,270,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,390,Buluwala,Rideegama,704,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,395,Hawenpola,Rideegama,1204,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,400,Kongoda,Rideegama,568,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,405,Akkara Panaha,Rideegama,729,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,410,Welagedara,Rideegama,1141,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,415,Paliella,Rideegama,1069,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,420,Metiyampotha,Rideegama,1311,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,425,Gonadeniya,Rideegama,639,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,430,Medakanda,Rideegama,172,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,435,Medagama,Rideegama,680,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,440,Nelaulla,Rideegama,706,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,445,Malbe,Rideegama,808,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,450,Mahawela,Rideegama,1744,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,455,Gallawa,Rideegama,1011,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,460,Mirissala,Rideegama,520,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,465,Dunumawa,Rideegama,464,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,470,Galbindinaela,Rideegama,417,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,475,Kosgolla,Rideegama,496,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,480,Pihimbuwa,Rideegama,804,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,485,Maspotha,Rideegama,576,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,490,Erepolakanda,Rideegama,152,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,495,Siyambalangamuwa,Rideegama,707,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,500,Thalgaspitiya,Rideegama,722,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,505,Jakaduwa,Rideegama,674,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,510,Balagala,Rideegama,635,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,515,Pussella,Rideegama,1042,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,520,Pusselikanda,Rideegama,366,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,525,Gonigoda,Rideegama,801,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,530,Meeliyadda,Rideegama,761,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,535,Kanadeniyawala,Rideegama,906,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,540,Ganegoda,Rideegama,535,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,545,Bogamuwa,Rideegama,1040,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,550,Kurukeppitiya,Rideegama,562,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,555,Paragoda,Rideegama,676,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,560,Ikiriwatta,Rideegama,846,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,63,565,Niyangama,Rideegama,977,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,66,5,Lokahettiya,Weerambugedara,429,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,66,10,Medagama,Weerambugedara,1076,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,66,15,Pathinwatta,Weerambugedara,796,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,66,20,Bamunugedara,Weerambugedara,708,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,66,25,Gallehera,Weerambugedara,655,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,66,30,Kadadunna,Weerambugedara,484,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,66,35,Weerambugedara,Weerambugedara,1229,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,66,40,Gonawa,Weerambugedara,931,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,66,45,Yalawa,Weerambugedara,1129,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,66,50,Madawala North,Weerambugedara,561,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,66,55,Sandagala South,Weerambugedara,814,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,66,60,Sandagala North,Weerambugedara,820,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,66,65,Damunugala,Weerambugedara,674,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,66,70,Piduruwella,Weerambugedara,1793,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,66,75,Clovis Watta,Weerambugedara,1231,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,66,80,Madawala South,Weerambugedara,859,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,66,85,Mudunna,Weerambugedara,848,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,66,90,Hanwella,Weerambugedara,769,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,66,95,Huruggamuwa,Weerambugedara,1137,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,66,100,Ginipenda,Weerambugedara,848,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,66,105,Kalugamuwa,Weerambugedara,1371,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,66,110,Yanthampola,Weerambugedara,531,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,66,115,Bulupitiya,Weerambugedara,880,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,66,120,Uhumeeya,Weerambugedara,1533,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,66,125,Wewelpola,Weerambugedara,600,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,66,130,Ranjanagama,Weerambugedara,1593,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,66,135,Kanumale,Weerambugedara,2501,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,66,140,Godavita,Weerambugedara,1045,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,66,145,Ambahera,Weerambugedara,1233,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,66,150,Galabadagama,Weerambugedara,731,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,66,155,Dehikumbura,Weerambugedara,1565,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,66,160,Poogalla,Weerambugedara,863,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,66,165,Udugama,Weerambugedara,615,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,66,170,Thammita,Weerambugedara,630,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,66,175,Parakumbura,Weerambugedara,1069,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,66,180,Algama,Weerambugedara,783,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,66,185,Kaduruwella,Weerambugedara,562,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,66,190,Sevendana,Weerambugedara,694,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,69,5,Karangamuwa,Kuliyapitiya East,1222,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,69,10,Dalupothagama,Kuliyapitiya East,1275,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,69,15,Polpitiya,Kuliyapitiya East,1440,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,69,20,Pothuwewa,Kuliyapitiya East,1024,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,69,25,Kotadeniyawa,Kuliyapitiya East,1141,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,69,30,Thelahera,Kuliyapitiya East,798,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,69,35,Nettipolagedara,Kuliyapitiya East,1500,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,69,40,Arakyala,Kuliyapitiya East,3076,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,69,45,Thoranegedara,Kuliyapitiya East,1281,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,69,50,Medelpola,Kuliyapitiya East,1376,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,69,55,Pothuhera,Kuliyapitiya East,2179,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,69,60,Kekunagolla,Kuliyapitiya East,4322,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,69,65,Dehigama,Kuliyapitiya East,1807,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,69,70,Siyambalagaskotuwa,Kuliyapitiya East,3231,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,69,75,Ambahenwewa,Kuliyapitiya East,1718,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,69,80,Bogamulla,Kuliyapitiya East,801,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,69,85,Andigedara,Kuliyapitiya East,920,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,69,90,Karagahagedara,Kuliyapitiya East,1034,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,69,95,Bogahapitiya,Kuliyapitiya East,1031,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,69,100,Kureekotuwa,Kuliyapitiya East,1656,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,69,105,Alahitiyawa,Kuliyapitiya East,1280,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,69,110,Godagama,Kuliyapitiya East,1005,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,69,115,Thalliyadda,Kuliyapitiya East,1573,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,69,120,Konduruwapola,Kuliyapitiya East,876,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,69,125,Barigoda,Kuliyapitiya East,1786,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,69,130,Ganangamuwa,Kuliyapitiya East,1128,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,69,135,Bihalpola,Kuliyapitiya East,909,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,69,140,Udagedara,Kuliyapitiya East,1128,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,69,145,Horombawa,Kuliyapitiya East,3316,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,69,150,Molligoda,Kuliyapitiya East,1784,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,69,155,Kosgolla,Kuliyapitiya East,1837,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,69,160,Mahagama,Kuliyapitiya East,752,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,69,165,Nakkawatta,Kuliyapitiya East,846,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,69,170,Hewanellagaraya,Kuliyapitiya East,780,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,69,175,Ihala Muruthenge,Kuliyapitiya East,1412,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,69,180,Pahala Muruthenge,Kuliyapitiya East,787,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,69,185,Galgammulla,Kuliyapitiya East,1016,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,69,190,Ranasgalla,Kuliyapitiya East,522,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,69,195,Wakkunuwala,Kuliyapitiya East,615,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,69,200,Etampola,Kuliyapitiya East,934,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,69,205,Rathneheruwa,Kuliyapitiya East,695,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,69,210,Deekirikewa,Kuliyapitiya East,976,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,69,215,Panavitiya,Kuliyapitiya East,1080,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,69,220,Dethawa,Kuliyapitiya East,669,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,69,225,Saliyala,Kuliyapitiya East,685,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,72,5,Katuwella,Kuliyapitiya West,511,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,72,10,Pahala Elathalawa,Kuliyapitiya West,1505,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,72,15,Mawela,Kuliyapitiya West,510,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,72,20,Koshena,Kuliyapitiya West,1448,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,72,25,Pahala Galpola,Kuliyapitiya West,1307,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,72,30,Ihala Galpola,Kuliyapitiya West,962,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,72,35,Ihala Elathalawa,Kuliyapitiya West,1065,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,72,40,Deegalla,Kuliyapitiya West,1739,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,72,45,Ihala Embawa,Kuliyapitiya West,1492,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,72,50,Kabalewa,Kuliyapitiya West,2324,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,72,55,Dikhera,Kuliyapitiya West,1147,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,72,60,Ilukhena,Kuliyapitiya West,1488,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,72,65,Kumbalwala,Kuliyapitiya West,1076,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,72,70,Pallewela,Kuliyapitiya West,1365,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,72,75,Pahala Weerambuwa,Kuliyapitiya West,1178,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,72,80,Ihala Weerambuwa,Kuliyapitiya West,1894,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,72,85,Kurudelpotha,Kuliyapitiya West,1083,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,72,90,Thabbomulla,Kuliyapitiya West,2674,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,72,95,Meegahakotuwa,Kuliyapitiya West,2256,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,72,100,Kuliyapitiya Town,Kuliyapitiya West,1789,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,72,105,Embawa,Kuliyapitiya West,1032,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,72,110,Pahala Embawa,Kuliyapitiya West,1430,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,72,115,Pahala Piduma,Kuliyapitiya West,1371,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,72,120,Assedduma,Kuliyapitiya West,1056,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,72,125,Kongahagedara,Kuliyapitiya West,994,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,72,130,Thummodara,Kuliyapitiya West,2177,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,72,135,Ihala Piduma,Kuliyapitiya West,672,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,72,140,Henegedara,Kuliyapitiya West,1875,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,72,145,Delana,Kuliyapitiya West,1295,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,72,150,Mookalanyaya,Kuliyapitiya West,1453,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,72,155,Kirindawa,Kuliyapitiya West,1032,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,72,160,Anukkane,Kuliyapitiya West,1039,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,72,165,Beminigalla,Kuliyapitiya West,904,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,72,170,Kumbukkotuwa,Kuliyapitiya West,989,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,72,175,Wahumuwa,Kuliyapitiya West,1307,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,72,180,Unaleeya,Kuliyapitiya West,1467,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,72,185,Kithalawa,Kuliyapitiya West,1360,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,72,190,Yakarawatta,Kuliyapitiya West,1198,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,72,195,Bohingamuwa,Kuliyapitiya West,1300,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,72,200,Haggamuwa,Kuliyapitiya West,690,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,72,205,Galahitiyawa,Kuliyapitiya West,2237,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,72,210,Dandagamuwa East,Kuliyapitiya West,1182,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,72,215,Dandagamuwa West,Kuliyapitiya West,1185,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,72,220,Pahala Kalugamuwa,Kuliyapitiya West,1169,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,72,225,Mahimpitiya,Kuliyapitiya West,990,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,72,230,Madakumburumulla,Kuliyapitiya West,1344,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,72,235,Thalahitimulla,Kuliyapitiya West,674,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,72,240,Weralugama,Kuliyapitiya West,1387,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,72,245,Ihala Kalugamuwa,Kuliyapitiya West,1623,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,72,250,Hammalawa,Kuliyapitiya West,1055,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,72,255,Galagedara,Kuliyapitiya West,431,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,72,260,Pitadeniya,Kuliyapitiya West,626,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,72,265,Diyadora,Kuliyapitiya West,956,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,72,270,Inguruwatta,Kuliyapitiya West,1515,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,72,275,Diyadora Ihala Watta,Kuliyapitiya West,1432,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,72,280,Narangalla,Kuliyapitiya West,1674,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,72,285,Wadugedara,Kuliyapitiya West,566,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,72,290,Kongolla,Kuliyapitiya West,971,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,72,295,Ihala Ennaruwa,Kuliyapitiya West,715,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,72,300,Deeyawala,Kuliyapitiya West,774,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,72,305,Udihitimulla,Kuliyapitiya West,577,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,72,310,Ketawalegedara,Kuliyapitiya West,604,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,72,315,Eluwapola,Kuliyapitiya West,767,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,72,320,Kandegedara,Kuliyapitiya West,690,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,72,325,Katuwattewela,Kuliyapitiya West,1253,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,72,330,Edandewela,Kuliyapitiya West,698,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,72,335,Wewagama,Kuliyapitiya West,895,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,72,340,Degammeda,Kuliyapitiya West,1143,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,75,5,Ihala Weerakodiyana,Udubaddawa,972,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,75,10,Kovulwewa,Udubaddawa,1183,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,75,15,Pahala Weerakodiyana,Udubaddawa,1001,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,75,20,Ranthetiyawa,Udubaddawa,731,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,75,25,Wathuwatta,Udubaddawa,1025,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,75,30,Habarawewa,Udubaddawa,916,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,75,35,Kekunawala,Udubaddawa,2121,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,75,40,Kandayaya,Udubaddawa,843,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,75,45,Kappangamuwa,Udubaddawa,1408,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,75,50,Kahadenigama,Udubaddawa,697,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,75,55,Divurumpola,Udubaddawa,1669,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,75,60,Pahala Yagamwela,Udubaddawa,2103,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,75,65,Ihala Yagamwela,Udubaddawa,1074,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,75,70,Gahalagaswala,Udubaddawa,1119,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,75,75,Siyambalagasruppa East,Udubaddawa,1117,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,75,80,Siyambalagasruppa West,Udubaddawa,2383,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,75,85,Dummalasooriya,Udubaddawa,713,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,75,90,Thunthota,Udubaddawa,753,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,75,95,Kattimahana,Udubaddawa,959,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,75,100,Palugamuwa,Udubaddawa,1655,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,75,105,Karandavila,Udubaddawa,1262,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,75,110,Bunnehepola,Udubaddawa,2362,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,75,115,Ihalagama North,Udubaddawa,953,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,75,120,Paranagama,Udubaddawa,1262,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,75,125,Pahalagama,Udubaddawa,1351,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,75,130,Ihalagama South,Udubaddawa,1104,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,75,135,Mahaagara,Udubaddawa,2131,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,75,140,Henegedara,Udubaddawa,1000,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,75,145,Kanubichchiya,Udubaddawa,925,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,75,150,Polgaha Agara,Udubaddawa,722,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,75,155,Dunakadeniya North,Udubaddawa,1465,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,75,160,Udadeniya,Udubaddawa,1129,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,75,165,Meegahapelessa,Udubaddawa,1461,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,75,170,Bibiladeniya,Udubaddawa,2164,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,75,175,Ammanamulla,Udubaddawa,870,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,75,180,Walpitagama,Udubaddawa,1169,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,75,185,Horathepola,Udubaddawa,1522,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,75,190,Nawasigahawatta,Udubaddawa,1258,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,75,195,Kootharippuwa,Udubaddawa,974,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,75,200,Dunakadeniya South,Udubaddawa,1737,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,75,205,Kumbukgahamulla,Udubaddawa,944,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,75,210,Ilippugamuwa,Udubaddawa,1370,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,75,215,Kumara Udawela,Udubaddawa,889,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,78,5,Gallehemulla,Pannala,1114,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,78,10,Nabirittankadawara,Pannala,2185,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,78,15,Udugama,Pannala,1486,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,78,20,Pethigodagedara,Pannala,1542,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,78,25,Eriyagolla,Pannala,2934,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,78,30,Yatattawala,Pannala,1129,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,78,35,Thelambugammana,Pannala,1129,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,78,40,Ingaradavula,Pannala,1184,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,78,45,Mohottawa,Pannala,1003,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,78,50,Batapotha Ela,Pannala,1344,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,78,55,Katugampala,Pannala,1567,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,78,60,Hamanagoda,Pannala,803,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,78,65,Mummana,Pannala,1602,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,78,70,Wattegedara,Pannala,1067,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,78,75,Wettewa,Pannala,1359,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,78,80,Kavudumunna,Pannala,1552,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,78,85,Hamangalla,Pannala,1402,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,78,90,Narangoda South,Pannala,1013,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,78,95,Narangoda North,Pannala,1575,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,78,100,Erepola,Pannala,1585,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,78,105,Madigepola,Pannala,699,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,78,110,Hengawa,Pannala,1249,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,78,115,Paragammana,Pannala,1620,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,78,120,Nedalagamuwa North,Pannala,1616,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,78,125,Nedalagamuwa South,Pannala,1723,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,78,130,Yayamulla,Pannala,1028,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,78,135,Raddalana,Pannala,1195,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,78,140,Waguruwela,Pannala,884,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,78,145,Mutugalayayagama,Pannala,1464,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,78,150,Kandepola,Pannala,1508,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,78,155,Hundirapola,Pannala,1429,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,78,160,Welpalla,Pannala,1263,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,78,165,Daraluwa,Pannala,1999,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,78,170,Hunuvila,Pannala,1120,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,78,175,Kongoda,Pannala,1006,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,78,180,Werahera,Pannala,1749,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,78,185,Bowatta,Pannala,1468,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,78,190,Koodalupotta,Pannala,2095,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,78,195,Bammanna,Pannala,2086,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,78,200,Kadirapola,Pannala,1187,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,78,205,Mahingamuwa,Pannala,1895,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,78,210,Dodampotta,Pannala,988,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,78,215,Konduruwawela,Pannala,1179,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,78,220,Meddepola Pahala,Pannala,1408,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,78,225,Maharagama,Pannala,2130,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,78,230,Meddepola Ihala,Pannala,788,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,78,235,Siyambalawalana,Pannala,694,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,78,240,Ihala Labbala,Pannala,808,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,78,245,Ihala Kotuwella,Pannala,1107,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,78,250,Horawadunna,Pannala,1722,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,78,255,Elabadagama East,Pannala,3588,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,78,260,Elabadagama North,Pannala,2501,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,78,265,Elabadagama West,Pannala,3083,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,78,270,Mookalana,Pannala,836,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,78,275,Makandura Ihala,Pannala,2682,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,78,280,Elivila,Pannala,1215,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,78,285,Gonulla East,Pannala,1121,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,78,290,Indivinna,Pannala,1582,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,78,295,Hettirippuwa,Pannala,1108,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,78,300,Villiyagama,Pannala,1012,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,78,305,Gonulla West,Pannala,1564,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,78,310,Irabadagama,Pannala,2286,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,78,315,Wetakeyawa,Pannala,1806,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,78,320,Makandura Pahala,Pannala,2568,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,78,325,Panwalakumbura,Pannala,1855,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,78,330,Hendiyagala,Pannala,2474,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,78,335,Sandalankawa,Pannala,2013,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,78,340,Thambakanda,Pannala,1226,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,78,345,Nalawalana,Pannala,2085,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,78,350,Medirivila,Pannala,1495,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,78,355,Pahala Galayaya,Pannala,2061,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,78,360,Ihala Galayaya,Pannala,1392,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,78,365,Pannala,Pannala,2041,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,78,370,Kekillapitiya,Pannala,1569,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,78,375,Maholawa,Pannala,2114,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,78,380,Thalammehera,Pannala,2459,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,78,385,Badabedda,Pannala,2353,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,78,390,Kohombapola,Pannala,1016,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,78,395,Elibichchiya,Pannala,1022,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,78,400,Mellawalana,Pannala,1662,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,78,405,Pahala Labbala,Pannala,1065,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,78,410,Bopitiya,Pannala,2044,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,78,415,Balawala,Pannala,1184,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,78,420,Mattegama,Pannala,1567,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,78,425,Wellewa,Pannala,1971,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,78,430,Narangamuwa,Pannala,1203,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,78,435,Malgamuwa,Pannala,1340,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,81,5,Pahamune,Narammala,1611,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,81,10,Kadahapola,Narammala,1937,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,81,15,Penthenigoda,Narammala,1487,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,81,20,Ganegoda,Narammala,539,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,81,25,Meewewa,Narammala,760,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,81,30,Dangolla,Narammala,1050,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,81,35,Meewewa / Bemmullegedara,Narammala,786,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,81,40,Puwakgahakotuwa,Narammala,743,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,81,45,Polgahayaya,Narammala,1720,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,81,50,Ginigathpitiya,Narammala,1274,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,81,55,Dambagirigama East,Narammala,1294,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,81,60,Medagoda,Narammala,887,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,81,65,Dambagirigama West,Narammala,1079,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,81,70,Narammala,Narammala,1995,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,81,75,Ranawatta,Narammala,1047,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,81,80,Senanayaka Colony,Narammala,570,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,81,85,Kottapitiya,Narammala,553,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,81,90,Ambagammana,Narammala,849,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,81,95,Yakkavita,Narammala,668,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,81,100,Halwella,Narammala,2672,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,81,105,Rammuthugala,Narammala,684,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,81,110,Welikumbura,Narammala,1003,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,81,115,Dampelessa,Narammala,1114,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,81,120,Kivulegedara,Narammala,1310,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,81,125,Polwattegedara,Narammala,919,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,81,130,Karalappala,Narammala,616,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,81,135,Embalapola,Narammala,419,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,81,140,Weragala,Narammala,828,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,81,145,Rangallepola,Narammala,738,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,81,150,Nakalagamuwa,Narammala,593,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,81,155,Godakooruwa,Narammala,951,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,81,160,Kivulgalla,Narammala,2457,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,81,165,Eriyagolla,Narammala,712,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,81,170,Metiyagane West,Narammala,652,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,81,175,Maravita,Narammala,1453,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,81,180,Muthugala East,Narammala,1114,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,81,185,Metiyagane East,Narammala,1120,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,81,190,Kasungama,Narammala,1121,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,81,195,Pelawatta,Narammala,1139,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,81,200,Pothupitiya,Narammala,889,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,81,205,Muthugala West,Narammala,855,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,81,210,Dambadeniya South,Narammala,2012,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,81,215,Dambadeniya North,Narammala,643,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,81,220,Udawelawatta,Narammala,944,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,81,225,Riligala,Narammala,1748,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,81,230,Athuruwala,Narammala,1827,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,81,235,Puskoladeniya,Narammala,1070,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,81,240,Delikanu Anga,Narammala,894,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,81,245,Kudagammana,Narammala,1727,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,81,250,Riloluwa,Narammala,736,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,81,255,Handapangala,Narammala,908,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,81,260,Paranagama,Narammala,651,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,81,265,Maradagolla,Narammala,1459,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,81,270,Epaladeniya,Narammala,979,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,84,5,Vilgamuwa,Alawwa,785,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,84,10,Vilgamuwa Watta,Alawwa,535,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,84,15,Wennoruwa West,Alawwa,918,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,84,20,Wennoruwa East,Alawwa,1068,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,84,25,Damunupola,Alawwa,694,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,84,30,Pannala,Alawwa,1031,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,84,35,Nungamuwa Pahala,Alawwa,763,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,84,40,Wadawa,Alawwa,842,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,84,45,Nungamuwa Ihala,Alawwa,607,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,84,50,Dehelgamuwa,Alawwa,642,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,84,55,Ihala Wettewa,Alawwa,884,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,84,60,Kiriwanapola,Alawwa,983,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,84,65,Kandegedara South,Alawwa,747,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,84,70,Welikare,Alawwa,835,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,84,75,Galgamuwa North,Alawwa,940,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,84,80,Galgamuwa South,Alawwa,789,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,84,85,Pangolla,Alawwa,723,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,84,90,Kandegedara North,Alawwa,945,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,84,95,Divulgahakotuwa,Alawwa,677,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,84,100,Waduwawa,Alawwa,1634,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,84,105,Lewdeniya,Alawwa,775,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,84,110,Poramadala,Alawwa,1075,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,84,115,Galatharaya,Alawwa,489,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,84,120,Hinnarapola,Alawwa,680,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,84,125,Nugawela,Alawwa,1476,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,84,130,Maharachchimulla,Alawwa,695,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,84,135,Pahala Kalalpitiya,Alawwa,1142,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,84,140,Henduwawa,Alawwa,760,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,84,145,Kendagolla,Alawwa,811,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,84,150,Boyawalana,Alawwa,796,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,84,155,Henduwawa Colony,Alawwa,1082,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,84,160,Ihala Kalalpitiya,Alawwa,738,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,84,165,Medagampola,Alawwa,1025,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,84,170,Maldeniya,Alawwa,638,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,84,175,Koholana,Alawwa,1801,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,84,180,Ihala Walakumbura,Alawwa,1216,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,84,185,Yatigaloluwa,Alawwa,1096,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,84,190,Pahala Walakumbura,Alawwa,1230,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,84,195,Alawwa South,Alawwa,2258,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,84,200,Alawwa North,Alawwa,2008,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,84,205,Kebellavita,Alawwa,742,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,84,210,Humbuluwa East,Alawwa,1332,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,84,215,Humbuluwa West,Alawwa,1749,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,84,220,Imbulgoda,Alawwa,617,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,84,225,Keppitiwalana,Alawwa,1475,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,84,230,Madawala,Alawwa,932,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,84,235,Othara Kiruwampola,Alawwa,715,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,84,240,Nebadawathura,Alawwa,891,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,84,245,Galdeniya,Alawwa,542,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,84,250,Kanameewala,Alawwa,695,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,84,255,Wedeniya,Alawwa,834,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,84,260,Nawathalwatta,Alawwa,1297,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,84,265,Thumbulla,Alawwa,1464,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,84,270,Abbowa,Alawwa,2174,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,84,275,Paramaulla,Alawwa,1672,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,84,280,Galpottepola,Alawwa,936,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,84,285,Miriheliya,Alawwa,1256,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,84,290,Pallemorugama,Alawwa,638,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,84,295,Udakekulawala,Alawwa,796,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,84,300,Udagankanda,Alawwa,997,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,84,305,Wewala,Alawwa,898,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,84,310,Pallekekulawala,Alawwa,706,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,84,315,Yattalgoda,Alawwa,677,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,84,320,Bowala,Alawwa,919,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,84,325,Bujjomuwa,Alawwa,1203,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,84,330,Kendahena,Alawwa,699,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,87,5,Ahugoda East,Polgahawela,1053,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,87,10,Amunugama,Polgahawela,974,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,87,15,Gammana,Polgahawela,729,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,87,20,Pothuhera East,Polgahawela,757,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,87,25,Pothuhera West,Polgahawela,1408,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,87,30,Ahugoda Meda,Polgahawela,567,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,87,35,Ahugoda West,Polgahawela,586,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,87,40,Mahapitiya,Polgahawela,584,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,87,45,Dewate Gedara,Polgahawela,239,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,87,50,Hiripathwella,Polgahawela,738,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,87,55,Ginneriya,Polgahawela,369,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,87,60,Wadakada,Polgahawela,806,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,87,65,Habarawa,Polgahawela,547,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,87,70,Embalawatta,Polgahawela,422,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,87,75,Lihinigiriya,Polgahawela,548,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,87,80,Medalassa Kalugamuwa,Polgahawela,442,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,87,85,Yatihena,Polgahawela,370,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,87,90,Maningamuwa,Polgahawela,457,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,87,95,Mawathagama,Polgahawela,520,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,87,100,Mandawela,Polgahawela,576,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,87,105,Kureepotta,Polgahawela,749,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,87,110,Arambepola,Polgahawela,669,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,87,115,Handugala,Polgahawela,1330,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,87,120,Bevilgamuwa East,Polgahawela,949,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,87,125,Bevilgamuwa West,Polgahawela,397,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,87,130,Thiyador Watta,Polgahawela,577,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,87,135,Dembegoda,Polgahawela,453,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,87,140,Imbulana,Polgahawela,515,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,87,145,Kebilittawala,Polgahawela,693,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,87,150,Egalla,Polgahawela,1046,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,87,155,Gallenamulla,Polgahawela,765,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,87,160,Udapola,Polgahawela,678,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,87,165,Kaluhendiwala,Polgahawela,314,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,87,170,Thalawattegedara,Polgahawela,740,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,87,175,Kolambalamulla,Polgahawela,411,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,87,180,Parabevila,Polgahawela,1438,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,87,185,Koradoluwa,Polgahawela,744,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,87,190,Walagammulla,Polgahawela,713,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,87,195,Kendahena,Polgahawela,319,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,87,200,Polpitiya North,Polgahawela,383,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,87,205,Poojapitiya,Polgahawela,326,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,87,210,Polambe,Polgahawela,306,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,87,215,Hondella,Polgahawela,1133,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,87,220,Imbulgoda,Polgahawela,658,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,87,225,Barahelagamuwa,Polgahawela,664,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,87,230,Dewalepola,Polgahawela,854,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,87,235,Ihala Udapola,Polgahawela,610,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,87,240,Divulkumbura,Polgahawela,611,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,87,245,Bandawa,Polgahawela,2455,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,87,250,Hathalispahuwa,Polgahawela,472,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,87,255,Rathmalgoda,Polgahawela,1004,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,87,260,Kollura,Polgahawela,554,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,87,265,Wellewa,Polgahawela,1071,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,87,270,Polpitiya South,Polgahawela,546,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,87,275,Nahakotamada,Polgahawela,395,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,87,280,Aragoda,Polgahawela,858,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,87,285,Sunilagama,Polgahawela,750,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,87,290,Denagamuwa,Polgahawela,1542,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,87,295,Madalagama,Polgahawela,1046,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,87,300,Godawela,Polgahawela,806,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,87,305,Kotambule,Polgahawela,653,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,87,310,Mawatta,Polgahawela,764,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,87,315,Weeragala,Polgahawela,446,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,87,320,Yogamuwakanda,Polgahawela,380,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,87,325,Epakanda,Polgahawela,1213,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,87,330,Ganegoda North,Polgahawela,646,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,87,335,Delgolla,Polgahawela,927,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,87,340,Gorokgahapotta,Polgahawela,702,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,87,345,Godigamuwa,Polgahawela,1029,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,87,350,Udukedeniya,Polgahawela,919,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,87,355,Panaliya North,Polgahawela,889,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,87,360,Tenpana,Polgahawela,1037,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,87,365,Kuleepitiya North,Polgahawela,830,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,87,370,Ganegoda South,Polgahawela,921,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,87,375,Polgahawela North,Polgahawela,1217,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,87,380,Meddalanda,Polgahawela,1351,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,87,385,Morugama,Polgahawela,1101,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,87,390,Galbadagama,Polgahawela,693,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,87,395,Weligodapitiya,Polgahawela,1097,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,87,400,Polgahawela South,Polgahawela,1776,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,87,405,Kuleepitiya South,Polgahawela,1157,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,87,410,Serapees Watta,Polgahawela,1061,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,87,415,Panaliya South,Polgahawela,829,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
+61,87,420,Oruliyadda,Polgahawela,2591,2024,branchgap_verified_2024_population_data.xlsx | MATCHES_BOTH_DCS_2024_TABLES
